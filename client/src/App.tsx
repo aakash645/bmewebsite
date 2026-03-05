@@ -16,6 +16,10 @@ import President from "@/pages/President";
 import Directors from "@/pages/Directors";
 import Products from "@/pages/Products";
 import KnowledgeHub from "@/pages/KnowledgeHub";
+import Contact from "@/pages/Contact";
+import Events from "@/pages/Events";
+import Team from "@/pages/Team";
+import Conclave from "@/pages/Conclave";
 
 function Router() {
   return (
@@ -29,6 +33,10 @@ function Router() {
           <Route path="/directors" component={Directors} />
           <Route path="/products" component={Products} />
           <Route path="/knowledge" component={KnowledgeHub} />
+          <Route path="/contact" component={Contact} />
+          <Route path="/events" component={Events} />
+          <Route path="/team" component={Team} />
+          <Route path="/conclave" component={Conclave} />
           <Route component={NotFound} />
         </Switch>
       </main>

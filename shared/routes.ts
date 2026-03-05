@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { insertInquirySchema, inquiries, announcements } from './schema';
+import { insertInquirySchema, inquiries, announcements, events, team } from './schema';
 
 export const errorSchemas = {
   validation: z.object({
@@ -29,6 +29,24 @@ export const api = {
       path: '/api/announcements' as const,
       responses: {
         200: z.array(z.custom<typeof announcements.$inferSelect>()),
+      },
+    },
+  },
+  events: {
+    list: {
+      method: 'GET' as const,
+      path: '/api/events' as const,
+      responses: {
+        200: z.array(z.custom<typeof events.$inferSelect>()),
+      },
+    },
+  },
+  team: {
+    list: {
+      method: 'GET' as const,
+      path: '/api/team' as const,
+      responses: {
+        200: z.array(z.custom<typeof team.$inferSelect>()),
       },
     },
   },

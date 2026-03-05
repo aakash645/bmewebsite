@@ -7,10 +7,12 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 const navLinks = [
   { name: "Home", href: "/" },
   { name: "About Us", href: "/about" },
-  { name: "President's Message", href: "/president" },
-  { name: "Board of Directors", href: "/directors" },
-  { name: "Products & Services", href: "/products" },
-  { name: "Knowledge Hub", href: "/knowledge" },
+  { name: "Team", href: "/team" },
+  { name: "Events", href: "/events" },
+  { name: "Conclave", href: "/conclave" },
+  { name: "Products", href: "/products" },
+  { name: "Knowledge", href: "/knowledge" },
+  { name: "Contact", href: "/contact" },
 ];
 
 export default function Navbar() {

@@ -59,5 +59,23 @@ export async function registerRoutes(
     }
   });
 
+  app.get(api.events.list.path, async (req, res) => {
+    try {
+      const results = await storage.getEvents();
+      res.status(200).json(results);
+    } catch (error) {
+      res.status(500).json({ message: "Internal Server Error" });
+    }
+  });
+
+  app.get(api.team.list.path, async (req, res) => {
+    try {
+      const results = await storage.getTeam();
+      res.status(200).json(results);
+    } catch (error) {
+      res.status(500).json({ message: "Internal Server Error" });
+    }
+  });
+
   return httpServer;
 }
