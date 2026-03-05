@@ -1,16 +1,63 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
+import { api } from "@shared/routes";
+import { z } from "zod";
 
 export async function registerRoutes(
   httpServer: Server,
   app: Express
 ): Promise<Server> {
-  // put application routes here
-  // prefix all routes with /api
+  // Seed initial announcements if none exist
+  async function seedDatabase() {
+    try {
+      const existing = await storage.getAnnouncements();
+      if (existing.length === 0) {
+        await storage.createAnnouncement({
+          title: "New BME App Launched",
+          content: "Stay updated on the go with our new BME app available for iOS and Android.",
+        });
+        await storage.createAnnouncement({
+          title: "Benchmark Prices Updated",
+          content: "Latest benchmark prices for Copper and Zinc have been released and circulated to members.",
+        });
+        await storage.createAnnouncement({
+          title: "Annual General Meeting 2026",
+          content: "The upcoming AGM will be held next month to discuss the future digital transformation of the Exchange.",
+        });
+      }
+    } catch (error) {
+      console.error("Error seeding database:", error);
+    }
+  }
 
-  // use storage to perform CRUD operations on the storage interface
-  // e.g. storage.insertUser(user) or storage.getUserByUsername(username)
+  // Call seed on startup
+  seedDatabase();
+
+  app.post(api.inquiries.create.path, async (req, res) => {
+    try {
+      const input = api.inquiries.create.input.parse(req.body);
+      const inquiry = await storage.createInquiry(input);
+      res.status(201).json(inquiry);
+    } catch (err) {
+      if (err instanceof z.ZodError) {
+        return res.status(400).json({
+          message: err.errors[0].message,
+          field: err.errors[0].path.join('.'),
+        });
+      }
+      res.status(500).json({ message: "Internal Server Error" });
+    }
+  });
+
+  app.get(api.announcements.list.path, async (req, res) => {
+    try {
+      const results = await storage.getAnnouncements();
+      res.status(200).json(results);
+    } catch (error) {
+      res.status(500).json({ message: "Internal Server Error" });
+    }
+  });
 
   return httpServer;
 }

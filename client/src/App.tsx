@@ -5,14 +5,35 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 
+// Components
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+
+// Pages
+import Home from "@/pages/Home";
+import About from "@/pages/About";
+import President from "@/pages/President";
+import Directors from "@/pages/Directors";
+import Products from "@/pages/Products";
+import KnowledgeHub from "@/pages/KnowledgeHub";
+
 function Router() {
   return (
-    <Switch>
-      {/* Add pages below */}
-      {/* <Route path="/" component={Home}/> */}
-      {/* Fallback to 404 */}
-      <Route component={NotFound} />
-    </Switch>
+    <div className="min-h-screen flex flex-col pt-20"> {/* pt-20 for fixed navbar */}
+      <Navbar />
+      <main className="flex-grow flex flex-col">
+        <Switch>
+          <Route path="/" component={Home} />
+          <Route path="/about" component={About} />
+          <Route path="/president" component={President} />
+          <Route path="/directors" component={Directors} />
+          <Route path="/products" component={Products} />
+          <Route path="/knowledge" component={KnowledgeHub} />
+          <Route component={NotFound} />
+        </Switch>
+      </main>
+      <Footer />
+    </div>
   );
 }
 
