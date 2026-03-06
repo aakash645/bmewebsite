@@ -77,5 +77,23 @@ export async function registerRoutes(
     }
   });
 
+  app.get(api.circulars.list.path, async (req, res) => {
+    try {
+      const results = await storage.getCirculars();
+      res.status(200).json(results);
+    } catch (error) {
+      res.status(500).json({ message: "Internal Server Error" });
+    }
+  });
+
+  app.get(api.gallery.list.path, async (req, res) => {
+    try {
+      const results = await storage.getGalleryItems();
+      res.status(200).json(results);
+    } catch (error) {
+      res.status(500).json({ message: "Internal Server Error" });
+    }
+  });
+
   return httpServer;
 }

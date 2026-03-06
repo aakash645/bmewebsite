@@ -4,11 +4,15 @@ import {
   announcements,
   events,
   team,
+  circulars,
+  gallery,
   type InsertInquiry,
   type InquiryResponse,
   type AnnouncementResponse,
   type Event,
-  type TeamMember
+  type TeamMember,
+  type Circular,
+  type GalleryItem
 } from "@shared/schema";
 import { desc } from "drizzle-orm";
 
@@ -18,6 +22,8 @@ export interface IStorage {
   createAnnouncement(announcement: { title: string; content: string }): Promise<AnnouncementResponse>;
   getEvents(): Promise<Event[]>;
   getTeam(): Promise<TeamMember[]>;
+  getCirculars(): Promise<Circular[]>;
+  getGalleryItems(): Promise<GalleryItem[]>;
 }
 
 export class DatabaseStorage implements IStorage {
@@ -41,6 +47,14 @@ export class DatabaseStorage implements IStorage {
 
   async getTeam(): Promise<TeamMember[]> {
     return await db.select().from(team).orderBy(team.order);
+  }
+
+  async getCirculars(): Promise<Circular[]> {
+    return await db.select().from(circulars).orderBy(desc(circulars.date));
+  }
+
+  async getGalleryItems(): Promise<GalleryItem[]> {
+    return await db.select().from(gallery).orderBy(desc(gallery.createdAt));
   }
 }
 

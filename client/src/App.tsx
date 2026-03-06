@@ -20,10 +20,13 @@ import Contact from "@/pages/Contact";
 import Events from "@/pages/Events";
 import Team from "@/pages/Team";
 import Conclave from "@/pages/Conclave";
+import Circulars from "@/pages/Circulars";
+import Gallery from "@/pages/Gallery";
+import Membership from "@/pages/Membership";
 
 function Router() {
   return (
-    <div className="min-h-screen flex flex-col pt-20"> {/* pt-20 for fixed navbar */}
+    <div className="min-h-screen flex flex-col pt-20">
       <Navbar />
       <main className="flex-grow flex flex-col">
         <Switch>
@@ -37,6 +40,9 @@ function Router() {
           <Route path="/events" component={Events} />
           <Route path="/team" component={Team} />
           <Route path="/conclave" component={Conclave} />
+          <Route path="/circulars" component={Circulars} />
+          <Route path="/gallery" component={Gallery} />
+          <Route path="/membership" component={Membership} />
           <Route component={NotFound} />
         </Switch>
       </main>
