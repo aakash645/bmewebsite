@@ -1,5 +1,3 @@
-import { useLocation } from "wouter";
-
 interface PageHeroProps {
   title: string;
   subtitle?: string;
@@ -16,7 +14,7 @@ export default function PageHero({ title, subtitle, backgroundImage, category }:
           alt={title}
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-slate-900/90 via-slate-900/70 to-slate-900/90"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/70 to-black/60"></div>
       </div>
 
       <div className="container relative z-10 mx-auto px-4 md:px-6 text-center">
@@ -29,7 +27,7 @@ export default function PageHero({ title, subtitle, backgroundImage, category }:
           {title}
         </h1>
         {subtitle && (
-          <p className="text-lg md:text-xl text-white/80 max-w-2xl mx-auto font-light leading-relaxed">
+          <p className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto font-light leading-relaxed">
             {subtitle}
           </p>
         )}
