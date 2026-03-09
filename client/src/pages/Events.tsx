@@ -16,14 +16,14 @@ const events = [
     date: "Monthly",
     location: "Mumbai & Regional Centers",
     description: "Promoting health and wellness among BME community members. A fun cycling event that brings together traders, brokers, and industry professionals for social responsibility.",
-    image: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=1000",
+    image: "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&q=80&w=1000",
   },
   {
     title: "BME Diwali Functions",
     date: "October-November 2026",
     location: "BME House, Mumbai & Zonal Chapters",
     description: "Celebration of the festival of lights with BME family. Networking events, cultural programs, and traditional festivities celebrating our industry community.",
-    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1000",
+    image: "https://images.unsplash.com/photo-1559027331-c89a0a6b769b?auto=format&fit=crop&q=80&w=1000",
   }
 ];
 
@@ -33,7 +33,7 @@ export default function Events() {
       <PageHero 
         title="Events & Exhibitions" 
         subtitle="Stay updated with our conclave, cyclothon, annual meetings, and networking events."
-        backgroundImage="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2000"
+        backgroundImage="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&q=80&w=2000"
         category="Calendar"
       />
 
@@ -84,14 +84,14 @@ export default function Events() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { title: "BME Conclave 2025", img: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=600" },
-              { title: "Cyclothon Event", img: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=600" },
-              { title: "Diwali Celebrations", img: "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&q=80&w=600" },
-              { title: "Industry Meet", img: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=600" },
-              { title: "AGM 2024", img: "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&q=80&w=600" },
-              { title: "Member Gathering", img: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=600" },
-              { title: "Zonal Meet", img: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=600" },
-              { title: "Awards Night", img: "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&q=80&w=600" },
+              { title: "Copper Trading Meet", img: "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&q=80&w=600" },
+              { title: "Zinc Conference", img: "https://images.unsplash.com/photo-1559027331-c89a0a6b769b?auto=format&fit=crop&q=80&w=600" },
+              { title: "Industry Seminar", img: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=600" },
+              { title: "Members Gathering", img: "https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&q=80&w=600" },
+              { title: "Metal Showcase", img: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=600" },
+              { title: "Trading Floor", img: "https://images.unsplash.com/photo-1447427788708-586f09866e43?auto=format&fit=crop&q=80&w=600" },
+              { title: "Awards Ceremony", img: "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&q=80&w=600" },
+              { title: "Regional Meet", img: "https://images.unsplash.com/photo-1559027331-c89a0a6b769b?auto=format&fit=crop&q=80&w=600" },
             ].map((item, i) => (
               <div key={i} className="aspect-square rounded-2xl overflow-hidden shadow-md group relative">
                 <img 

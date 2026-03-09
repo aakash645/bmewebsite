@@ -17,8 +17,8 @@ export default function Home() {
       <section className="relative min-h-[90vh] flex items-center justify-center pt-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
-            src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=2000"
-            alt="Industrial Metal"
+            src="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&q=80&w=2000"
+            alt="Copper Metals Industrial"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/70 to-transparent"></div>
@@ -51,7 +51,7 @@ export default function Home() {
       {/* STATS SECTION */}
       <section className="py-20 bg-background relative -mt-10 z-20">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
             {[
               { icon: ShieldCheck, title: "90+ Years", desc: "Of Industry Trust" },
               { icon: Factory, title: "600+", desc: "Active Members" },
@@ -59,12 +59,12 @@ export default function Home() {
               { icon: Trophy, title: "Benchmark", desc: "Pricing Authority" }
             ].map((stat, i) => (
               <Card key={i} className="border-none shadow-lg hover:-translate-y-2 transition-transform duration-300 bg-white">
-                <CardContent className="p-8 flex flex-col items-center text-center">
-                  <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-                    <stat.icon className="w-8 h-8 text-primary" />
+                <CardContent className="p-4 md:p-8 flex flex-col items-center text-center">
+                  <div className="w-12 h-12 md:w-16 md:h-16 rounded-2xl bg-primary/10 flex items-center justify-center mb-3 md:mb-6">
+                    <stat.icon className="w-6 h-6 md:w-8 md:h-8 text-primary" />
                   </div>
-                  <h3 className="text-2xl font-serif font-bold mb-2">{stat.title}</h3>
-                  <p className="text-muted-foreground">{stat.desc}</p>
+                  <h3 className="text-xl md:text-2xl font-serif font-bold mb-2">{stat.title}</h3>
+                  <p className="text-xs md:text-sm text-muted-foreground">{stat.desc}</p>
                 </CardContent>
               </Card>
             ))}
@@ -141,8 +141,8 @@ export default function Home() {
             <div className="relative">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10">
                 <img 
-                  src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1000" 
-                  alt="Business meeting"
+                  src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=1000" 
+                  alt="Metals Trading Business"
                   className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
                 />
               </div>

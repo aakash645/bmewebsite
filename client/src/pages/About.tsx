@@ -8,7 +8,7 @@ export default function About() {
       <PageHero 
         title="Our Heritage" 
         subtitle="From a modest beginning in 1933 to a powerhouse of over 600 members across India."
-        backgroundImage="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2000"
+        backgroundImage="https://images.unsplash.com/photo-1447427788708-586f09866e43?auto=format&fit=crop&q=80&w=2000"
         category="Our Legacy"
       />
 
@@ -25,8 +25,8 @@ export default function About() {
           </div>
           <div className="relative">
             <img 
-              src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1000" 
-              alt="Corporate"
+              src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=1000" 
+              alt="Metal Ingots Manufacturing"
               className="rounded-3xl shadow-2xl object-cover h-[450px] w-full"
             />
           </div>

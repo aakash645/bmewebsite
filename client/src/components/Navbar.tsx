@@ -52,7 +52,7 @@ export default function Navbar() {
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
         scrolled
           ? "bg-white/95 backdrop-blur-md shadow-lg py-2"
-          : "bg-background py-3"
+          : "bg-background py-4"
       }`}
     >
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
@@ -60,12 +60,12 @@ export default function Navbar() {
           href="/"
           className="flex items-center gap-3 group transition-transform hover:scale-105"
         >
-          <img src={bmeLogoPath} alt="BME Logo" className="h-12 w-auto" />
+          <img src={bmeLogoPath} alt="BME Logo" className="h-16 w-auto md:h-20" />
           <div className="hidden sm:block">
-            <h1 className="font-serif font-bold text-sm md:text-base leading-none text-foreground">
+            <h1 className="font-serif font-bold text-xs md:text-sm leading-none text-foreground">
               BOMBAY METAL EXCHANGE
             </h1>
-            <p className="text-[0.65rem] uppercase tracking-wider text-primary font-semibold">
+            <p className="text-[0.6rem] md:text-[0.65rem] uppercase tracking-wider text-primary font-semibold">
               Since 1933
             </p>
           </div>

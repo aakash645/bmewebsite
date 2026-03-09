@@ -8,7 +8,7 @@ export default function Contact() {
       <PageHero 
         title="Contact Us" 
         subtitle="Get in touch with the apex body of non-ferrous metals. We are here to assist you."
-        backgroundImage="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2000"
+        backgroundImage="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&q=80&w=2000"
         category="Get in Touch"
       />
 
