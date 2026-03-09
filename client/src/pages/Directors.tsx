@@ -1,26 +1,41 @@
 import PageHero from "@/components/PageHero";
 import { Card, CardContent } from "@/components/ui/card";
 
+// Import images
+import sushilKothariImg from "@assets/Sushil_Kothari_F_1773049201801.jpg";
+import rikabMehtaImg from "@assets/Rikab_Mehta_1_1773049201800.png";
+import manishJainImg from "@assets/Manish_Jain_1773049201799.jpg";
+import atulGoyalImg from "@assets/Atul_Goyal_1773049201794.png";
+import alpeshMunotImg from "@assets/alpesh_munot_1773049201793.png";
+import mihirParaikhImg from "@assets/Mihir_Parikh_ai-removebg-preview_1773049201800.png";
+import sandeepJainImg from "@assets/sandeep_Jain_1773049201801.png";
+import abhineetAggarwalImg from "@assets/Abhineet_Aggarwal_F_1773049201792.png";
+import amitSangaiImg from "@assets/Amieet_Sangai_1773049201794.png";
+import gautamParoliaImg from "@assets/Gautam_Parolia_1773049201798.jpg";
+import gautamJainImg from "@assets/GaUTAM_jAIN_1773049201797.jpg";
+import chiragMajithiaImg from "@assets/Chirag_Majithia_2_1773049201795.jpg";
+import akashShahImg from "@assets/aKASH_sHAH_1773049201793.jpg";
+
 export default function Directors() {
   const officeBarers = [
-    { name: "Shri Sushil R. Kothari", role: "President", image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400" },
-    { name: "Shri Rikab V. Mehta", role: "Chairman Emeritus", image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400" },
+    { name: "Shri Sushil R. Kothari", role: "President", image: sushilKothariImg },
+    { name: "Shri Rikab V. Mehta", role: "Chairman Emeritus", image: rikabMehtaImg },
     { name: "Shri Mahendra K. Mehta", role: "Sr. Vice President", image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=400" },
-    { name: "Shri Manish P. Jain", role: "Vice President", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=400" },
-    { name: "Shri Atul L. Goyal", role: "Hon. Secretary / Director", image: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=400" },
-    { name: "Shri Alpesh P. Munot", role: "Treasurer / Director", image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400" },
-    { name: "Shri Mihir R. Parikh", role: "Hon. Jt. Secretary / Director", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=400" },
-    { name: "Shri Sandeep T. Jain", role: "Imm. Past President / Director", image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=400" },
+    { name: "Shri Manish P. Jain", role: "Vice President", image: manishJainImg },
+    { name: "Shri Atul L. Goyal", role: "Hon. Secretary / Director", image: atulGoyalImg },
+    { name: "Shri Alpesh P. Munot", role: "Treasurer / Director", image: alpeshMunotImg },
+    { name: "Shri Mihir R. Parikh", role: "Hon. Jt. Secretary / Director", image: mihirParaikhImg },
+    { name: "Shri Sandeep T. Jain", role: "Imm. Past President / Director", image: sandeepJainImg },
   ];
 
   const directors = [
-    { name: "Shri Hemant K. Parekh", role: "Past President / Director", image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=400" },
-    { name: "Shri Abhineet V. Aggarwal", role: "Director", image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400" },
-    { name: "Shri Amit R. Sangai", role: "Director", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=400" },
-    { name: "Shri Gautam P. Parolia", role: "Director", image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400" },
-    { name: "Shri Gautam N. Jain", role: "Director", image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=400" },
-    { name: "Shri Chirag D. Majithia", role: "Director", image: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=400" },
-    { name: "Shri Akash S. Shah", role: "Director", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=400" },
+    { name: "Shri Hemant K. Parekh", role: "Past President / Director", image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400" },
+    { name: "Shri Abhineet V. Aggarwal", role: "Director", image: abhineetAggarwalImg },
+    { name: "Shri Amit R. Sangai", role: "Director", image: amitSangaiImg },
+    { name: "Shri Gautam P. Parolia", role: "Director", image: gautamParoliaImg },
+    { name: "Shri Gautam N. Jain", role: "Director", image: gautamJainImg },
+    { name: "Shri Chirag D. Majithia", role: "Director", image: chiragMajithiaImg },
+    { name: "Shri Akash S. Shah", role: "Director", image: akashShahImg },
   ];
 
   return (

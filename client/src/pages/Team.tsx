@@ -2,43 +2,58 @@ import PageHero from "@/components/PageHero";
 import { Card, CardContent } from "@/components/ui/card";
 import { Briefcase, Mail, Linkedin } from "lucide-react";
 
+// Import images
+import sushilKothariImg from "@assets/Sushil_Kothari_F_1773049201801.jpg";
+import rikabMehtaImg from "@assets/Rikab_Mehta_1_1773049201800.png";
+import manishJainImg from "@assets/Manish_Jain_1773049201799.jpg";
+import atulGoyalImg from "@assets/Atul_Goyal_1773049201794.png";
+import alpeshMunotImg from "@assets/alpesh_munot_1773049201793.png";
+import abhineetAggarwalImg from "@assets/Abhineet_Aggarwal_F_1773049201792.png";
+import gautamParoliaImg from "@assets/Gautam_Parolia_1773049201798.jpg";
+
 const teamMembers = [
   {
-    name: "Hemant Parikh",
+    name: "Shri Sushil R. Kothari",
     role: "President",
     category: "Office Bearer",
-    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400"
+    image: sushilKothariImg
   },
   {
-    name: "Sanjay Shah",
+    name: "Shri Rikab V. Mehta",
+    role: "Chairman Emeritus",
+    category: "Office Bearer",
+    image: rikabMehtaImg
+  },
+  {
+    name: "Shri Manish P. Jain",
     role: "Vice President",
     category: "Office Bearer",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=400"
+    image: manishJainImg
   },
   {
-    name: "Rajesh Kothari",
-    role: "Secretary",
-    category: "Office Bearer",
-    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=400"
-  },
-  {
-    name: "Anil Agarwal",
-    role: "Managing Director",
+    name: "Shri Atul L. Goyal",
+    role: "Hon. Secretary / Director",
     category: "Board Member",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400"
+    image: atulGoyalImg
   },
   {
-    name: "Sushil Mehta",
-    role: "Executive Director",
+    name: "Shri Alpesh P. Munot",
+    role: "Treasurer / Director",
     category: "Board Member",
-    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=400"
+    image: alpeshMunotImg
   },
   {
-    name: "Prakash Jain",
-    role: "Regional Director",
+    name: "Shri Abhineet V. Aggarwal",
+    role: "Director",
     category: "Board Member",
-    image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=400"
-  }
+    image: abhineetAggarwalImg
+  },
+  {
+    name: "Shri Gautam P. Parolia",
+    role: "Director",
+    category: "Board Member",
+    image: gautamParoliaImg
+  },
 ];
 
 export default function Team() {
@@ -55,13 +70,13 @@ export default function Team() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center mb-16">
             <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-4">Governance</h2>
-            <h3 className="text-4xl font-serif font-bold">Office Bearers</h3>
+            <h3 className="text-4xl font-serif font-bold">Office Bearers & Directors</h3>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
-            {teamMembers.slice(0, 3).map((member, i) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {teamMembers.map((member, i) => (
               <Card key={i} className="group overflow-hidden border-none shadow-xl hover:-translate-y-2 transition-all duration-300">
-                <div className="aspect-[4/5] overflow-hidden relative">
+                <div className="aspect-[3/4] overflow-hidden relative">
                   <img 
                     src={member.image} 
                     alt={member.name}
@@ -79,27 +94,6 @@ export default function Team() {
                   <h4 className="text-2xl font-serif font-bold mb-1">{member.name}</h4>
                   <p className="text-primary font-medium">{member.role}</p>
                   <p className="text-xs text-muted-foreground uppercase tracking-widest mt-4">{member.category}</p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-
-          <div className="text-center mb-16">
-            <h3 className="text-4xl font-serif font-bold">Board of Directors</h3>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {teamMembers.slice(3).map((member, i) => (
-              <Card key={i} className="group border-none bg-muted/30 hover:bg-muted/50 transition-colors">
-                <CardContent className="p-8 flex items-center gap-6">
-                  <div className="w-20 h-20 rounded-full overflow-hidden shrink-0 border-2 border-primary/20">
-                    <img src={member.image} alt={member.name} className="w-full h-full object-cover" />
-                  </div>
-                  <div>
-                    <h4 className="text-xl font-serif font-bold">{member.name}</h4>
-                    <p className="text-sm text-primary font-medium">{member.role}</p>
-                    <p className="text-[10px] text-muted-foreground uppercase tracking-widest mt-2">{member.category}</p>
-                  </div>
                 </CardContent>
               </Card>
             ))}
