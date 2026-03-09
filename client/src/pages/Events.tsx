@@ -12,6 +12,7 @@ import bme5 from "@assets/bme5_1773052578115.jpeg";
 import bme6 from "@assets/bme6_1773052578115.jpeg";
 import bme7 from "@assets/bme7_1773052578116.jpeg";
 import bme8 from "@assets/bme8_1773052578116.jpeg";
+import bme13 from "@assets/bme13_1773052578119.jpeg";
 
 const events = [
   {
@@ -19,21 +20,21 @@ const events = [
     date: "April 8-9, 2025",
     location: "Grand Hotel, Mumbai",
     description: "The flagship annual gathering of BME with government officials, industry leaders, and 725+ members. Policy discussions, networking, and the prestigious Dhaturatna Awards.",
-    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1000",
+    image: bme4,
   },
   {
     title: "BME-Cyclothon",
     date: "Monthly",
     location: "Mumbai & Regional Centers",
     description: "Promoting health and wellness among BME community members. A fun cycling event that brings together traders, brokers, and industry professionals for social responsibility.",
-    image: "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&q=80&w=1000",
+    image: bme13,
   },
   {
     title: "BME Diwali Functions",
-    date: "October-November 2026",
+    date: "October-November 2025",
     location: "BME House, Mumbai & Zonal Chapters",
     description: "Celebration of the festival of lights with BME family. Networking events, cultural programs, and traditional festivities celebrating our industry community.",
-    image: "https://images.unsplash.com/photo-1559027331-c89a0a6b769b?auto=format&fit=crop&q=80&w=1000",
+    image: bme5,
   }
 ];
 
@@ -43,38 +44,39 @@ export default function Events() {
       <PageHero 
         title="Events & Exhibitions" 
         subtitle="Stay updated with our conclave, cyclothon, annual meetings, and networking events."
-        backgroundImage="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&q=80&w=2000"
+        backgroundImage={bme3}
         category="Calendar"
       />
 
-      <section className="py-24 bg-background">
+      <section className="py-12 sm:py-16 md:py-24 bg-background">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="space-y-12">
+          <div className="space-y-8 sm:space-y-12">
             {events.map((event, i) => (
-              <div key={i} className="group grid md:grid-cols-[1fr_2fr] gap-8 bg-white rounded-3xl overflow-hidden border-2 border-primary/10 hover:border-primary hover:shadow-xl transition-all">
-                <div className="h-64 md:h-auto overflow-hidden">
+              <div key={i} className="group grid grid-cols-1 md:grid-cols-[1fr_2fr] gap-0 md:gap-8 bg-white dark:bg-card rounded-md overflow-hidden border border-primary/10 hover:border-primary hover:shadow-xl transition-all" data-testid={`card-event-${i}`}>
+                <div className="h-48 sm:h-64 md:h-auto overflow-hidden">
                   <img 
                     src={event.image} 
                     alt={event.title}
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    data-testid={`img-event-${i}`}
                   />
                 </div>
-                <div className="p-8 flex flex-col justify-center">
-                  <div className="flex flex-wrap gap-4 mb-4">
-                    <div className="flex items-center gap-2 text-primary font-semibold text-sm bg-primary/10 px-3 py-1 rounded-full">
-                      <Calendar className="w-4 h-4" />
+                <div className="p-4 sm:p-6 md:p-8 flex flex-col justify-center">
+                  <div className="flex flex-wrap gap-2 sm:gap-4 mb-3 sm:mb-4">
+                    <div className="flex items-center gap-1.5 sm:gap-2 text-primary font-semibold text-xs sm:text-sm bg-primary/10 px-2 sm:px-3 py-1 rounded-full">
+                      <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                       {event.date}
                     </div>
-                    <div className="flex items-center gap-2 text-muted-foreground text-sm bg-muted/50 px-3 py-1 rounded-full">
-                      <MapPin className="w-4 h-4" />
+                    <div className="flex items-center gap-1.5 sm:gap-2 text-muted-foreground text-xs sm:text-sm bg-muted/50 px-2 sm:px-3 py-1 rounded-full">
+                      <MapPin className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                       {event.location}
                     </div>
                   </div>
-                  <h3 className="text-3xl font-serif font-bold mb-4 group-hover:text-primary transition-colors">{event.title}</h3>
-                  <p className="text-muted-foreground mb-6 max-w-2xl leading-relaxed">
+                  <h3 className="text-xl sm:text-2xl md:text-3xl font-serif font-bold mb-2 sm:mb-4 group-hover:text-primary transition-colors" data-testid={`text-event-title-${i}`}>{event.title}</h3>
+                  <p className="text-muted-foreground mb-4 sm:mb-6 max-w-2xl leading-relaxed text-sm sm:text-base">
                     {event.description}
                   </p>
-                  <Button className="w-fit rounded-full px-8 gap-2 bg-primary text-white hover:bg-primary/90">
+                  <Button className="w-fit rounded-full px-6 sm:px-8 gap-2 bg-primary text-white" data-testid={`button-event-details-${i}`}>
                     View Details <ArrowRight className="w-4 h-4" />
                   </Button>
                 </div>
@@ -85,11 +87,11 @@ export default function Events() {
       </section>
 
       {/* Past Highlights Gallery */}
-      <section className="py-24 bg-muted/30">
+      <section className="py-12 sm:py-16 md:py-24 bg-muted/30">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-serif font-bold mb-2">Past Highlights</h2>
-            <p className="text-muted-foreground text-lg">Visual memories from our successful events and exhibitions</p>
+          <div className="text-center mb-8 sm:mb-12 md:mb-16">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold mb-2">Past Highlights</h2>
+            <p className="text-muted-foreground text-sm sm:text-base md:text-lg">Visual memories from our successful events and exhibitions</p>
             <div className="w-24 h-1 bg-primary mx-auto mt-4"></div>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">

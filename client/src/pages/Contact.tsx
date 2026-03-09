@@ -1,6 +1,7 @@
 import { Mail, Phone, MapPin, ExternalLink } from "lucide-react";
 import InquiryForm from "@/components/InquiryForm";
 import PageHero from "@/components/PageHero";
+import bme10 from "@assets/bme10_1773052578117.jpeg";
 
 export default function Contact() {
   return (
@@ -8,13 +9,13 @@ export default function Contact() {
       <PageHero 
         title="Contact Us" 
         subtitle="Get in touch with the apex body of non-ferrous metals. We are here to assist you."
-        backgroundImage="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&q=80&w=2000"
+        backgroundImage={bme10}
         category="Get in Touch"
       />
 
-      <section className="py-24 bg-background">
+      <section className="py-12 md:py-24 bg-background">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-16">
             <div className="space-y-12">
               <div>
                 <h2 className="text-3xl font-serif font-bold mb-8 text-foreground">Registered Office</h2>
@@ -86,7 +87,7 @@ export default function Contact() {
             </div>
 
             <div className="relative">
-              <div className="bg-white p-8 md:p-12 rounded-3xl shadow-2xl border-2 border-primary/10 relative sticky top-24">
+              <div className="bg-white p-6 md:p-12 rounded-3xl shadow-2xl border-2 border-primary/10 relative sticky top-24">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-full -z-10"></div>
                 <h2 className="text-3xl font-serif font-bold mb-8 text-foreground">Send an Inquiry</h2>
                 <InquiryForm />
@@ -97,7 +98,7 @@ export default function Contact() {
       </section>
 
       {/* Google Maps Section */}
-      <section className="w-full h-[500px] bg-muted relative">
+      <section className="w-full h-[300px] md:h-[500px] bg-muted relative">
         <iframe
           width="100%"
           height="100%"

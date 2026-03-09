@@ -1,5 +1,6 @@
 import PageHero from "@/components/PageHero";
 import { Card, CardContent } from "@/components/ui/card";
+import bme12 from "@assets/bme12_1773052578118.jpeg";
 
 // Import images
 import sushilKothariImg from "@assets/Sushil_Kothari_F_1773049201801.jpg";
@@ -44,7 +45,7 @@ export default function Directors() {
       <PageHero 
         title="Board of Directors" 
         subtitle="Visionary leaders guiding BME towards a sustainable future."
-        backgroundImage="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2000"
+        backgroundImage={bme12}
         category="Governance"
       />
 
@@ -61,7 +62,7 @@ export default function Directors() {
         {/* Office Bearers */}
         <div className="mb-24">
           <h2 className="text-4xl font-serif font-bold mb-12 text-center">Office Bearers</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8">
             {officeBarers.map((member, i) => (
               <Card key={i} className="group border-none shadow-xl hover:shadow-2xl transition-all overflow-hidden bg-white">
                 <div className="aspect-[3/4] overflow-hidden">
@@ -71,9 +72,9 @@ export default function Directors() {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
-                <CardContent className="p-6 text-center">
-                  <h4 className="text-lg font-serif font-bold text-foreground mb-1 line-clamp-2">{member.name}</h4>
-                  <p className="text-sm text-primary font-semibold leading-relaxed">{member.role}</p>
+                <CardContent className="p-4 md:p-6 text-center">
+                  <h4 className="text-sm md:text-lg font-serif font-bold text-foreground mb-1 line-clamp-2">{member.name}</h4>
+                  <p className="text-xs md:text-sm text-primary font-semibold leading-relaxed">{member.role}</p>
                 </CardContent>
               </Card>
             ))}
@@ -83,7 +84,7 @@ export default function Directors() {
         {/* Board Directors */}
         <div>
           <h2 className="text-4xl font-serif font-bold mb-12 text-center">Board Directors</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8">
             {directors.map((member, i) => (
               <Card key={i} className="group border-none shadow-lg hover:shadow-xl transition-all overflow-hidden bg-white">
                 <div className="aspect-[3/4] overflow-hidden">
@@ -93,9 +94,9 @@ export default function Directors() {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
-                <CardContent className="p-6 text-center">
-                  <h4 className="text-lg font-serif font-bold text-foreground mb-1 line-clamp-2">{member.name}</h4>
-                  <p className="text-sm text-accent font-semibold leading-relaxed">{member.role}</p>
+                <CardContent className="p-4 md:p-6 text-center">
+                  <h4 className="text-sm md:text-lg font-serif font-bold text-foreground mb-1 line-clamp-2">{member.name}</h4>
+                  <p className="text-xs md:text-sm text-accent font-semibold leading-relaxed">{member.role}</p>
                 </CardContent>
               </Card>
             ))}

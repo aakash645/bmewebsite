@@ -42,17 +42,17 @@ export default function Gallery() {
       <PageHero 
         title="BME Gallery" 
         subtitle="Visual highlights from our conclaves, award ceremonies, government interactions, and community activities."
-        backgroundImage="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2000"
+        backgroundImage={bme14}
         category="Visuals"
       />
 
-      <section className="py-24 bg-background">
+      <section className="py-12 md:py-24 bg-background">
         <div className="container mx-auto px-4 md:px-6">
           <Tabs defaultValue="All" className="w-full">
-            <div className="flex justify-center mb-12 overflow-x-auto">
-              <TabsList className="bg-muted/50 p-1 rounded-full border-2 border-primary/20 flex-shrink-0">
+            <div className="flex justify-center mb-12 overflow-x-auto scrollbar-hide -mx-4 px-4 md:mx-0 md:px-0">
+              <TabsList className="bg-muted/50 p-1 rounded-full border-2 border-primary/20 inline-flex flex-nowrap min-w-0">
                 {categories.map((cat) => (
-                  <TabsTrigger key={cat} value={cat} className="rounded-full px-6 data-[state=active]:bg-primary data-[state=active]:text-white whitespace-nowrap">
+                  <TabsTrigger key={cat} value={cat} data-testid={`tab-gallery-${cat.toLowerCase()}`} className="rounded-full px-3 sm:px-6 text-xs sm:text-sm data-[state=active]:bg-primary data-[state=active]:text-white whitespace-nowrap">
                     {cat}
                   </TabsTrigger>
                 ))}
@@ -61,24 +61,24 @@ export default function Gallery() {
 
             {categories.map((cat) => (
               <TabsContent key={cat} value={cat} className="mt-0">
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-4">
                   {cat === "All" 
                     ? galleryItems.map((item) => (
-                      <div key={item.id} className="aspect-square rounded-2xl overflow-hidden shadow-lg group relative">
+                      <div key={item.id} data-testid={`gallery-item-${item.id}`} className="aspect-square rounded-md overflow-hidden shadow-lg group relative">
                         <img src={item.image} alt={item.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-2 sm:p-4">
                           <div>
-                            <p className="text-white font-semibold text-sm">{item.title}</p>
+                            <p className="text-white font-semibold text-xs sm:text-sm">{item.title}</p>
                             <p className="text-white/70 text-xs mt-1">{item.category}</p>
                           </div>
                         </div>
                       </div>
                     ))
                     : galleryItems.filter(item => item.category === cat).map((item) => (
-                      <div key={item.id} className="aspect-square rounded-2xl overflow-hidden shadow-lg group relative">
+                      <div key={item.id} data-testid={`gallery-item-${item.id}`} className="aspect-square rounded-md overflow-hidden shadow-lg group relative">
                         <img src={item.image} alt={item.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                          <p className="text-white font-semibold text-sm">{item.title}</p>
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-2 sm:p-4">
+                          <p className="text-white font-semibold text-xs sm:text-sm">{item.title}</p>
                         </div>
                       </div>
                     ))

@@ -1,6 +1,7 @@
 import PageHero from "@/components/PageHero";
 import { Card, CardContent } from "@/components/ui/card";
 import { Briefcase, Mail, Linkedin } from "lucide-react";
+import bme4 from "@assets/bme4_1773052578114.jpeg";
 
 // Import images
 import sushilKothariImg from "@assets/Sushil_Kothari_F_1773049201801.jpg";
@@ -62,7 +63,7 @@ export default function Team() {
       <PageHero 
         title="Our Team" 
         subtitle="Meet the visionary leaders and dedicated professionals driving the BME legacy forward."
-        backgroundImage="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000"
+        backgroundImage={bme4}
         category="Leadership"
       />
 
@@ -73,7 +74,7 @@ export default function Team() {
             <h3 className="text-4xl font-serif font-bold">Office Bearers & Directors</h3>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8">
             {teamMembers.map((member, i) => (
               <Card key={i} className="group overflow-hidden border-none shadow-xl hover:-translate-y-2 transition-all duration-300">
                 <div className="aspect-[3/4] overflow-hidden relative">
@@ -90,8 +91,8 @@ export default function Team() {
                     </div>
                   </div>
                 </div>
-                <CardContent className="p-8 text-center">
-                  <h4 className="text-2xl font-serif font-bold mb-1">{member.name}</h4>
+                <CardContent className="p-4 md:p-8 text-center">
+                  <h4 className="text-base md:text-2xl font-serif font-bold mb-1">{member.name}</h4>
                   <p className="text-primary font-medium">{member.role}</p>
                   <p className="text-xs text-muted-foreground uppercase tracking-widest mt-4">{member.category}</p>
                 </CardContent>

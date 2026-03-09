@@ -7,6 +7,7 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 import { useAnnouncements } from "@/hooks/use-announcements";
 import InquiryForm from "@/components/InquiryForm";
 import { format } from "date-fns";
+import bmeConclaveImg from "@assets/bme1_1773052578105.jpeg";
 
 export default function Home() {
   const { data: announcements, isLoading } = useAnnouncements();
@@ -14,10 +15,10 @@ export default function Home() {
   return (
     <div className="flex flex-col w-full">
       {/* HERO SECTION */}
-      <section className="relative min-h-[90vh] flex items-center justify-center pt-20 overflow-hidden">
+      <section className="relative min-h-[80vh] sm:min-h-[90vh] flex items-center justify-center pt-16 sm:pt-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
-            src="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&q=80&w=2000"
+            src={bmeConclaveImg}
             alt="Copper Metals Industrial"
             className="w-full h-full object-cover"
           />
@@ -26,21 +27,21 @@ export default function Home() {
 
         <div className="container relative z-10 mx-auto px-4 md:px-6 flex flex-col md:flex-row items-center">
           <div className="max-w-3xl text-left">
-            <div className="inline-block px-4 py-1.5 rounded-full border border-primary/30 bg-primary/10 text-primary font-semibold text-sm mb-6 backdrop-blur-sm">
+            <div className="inline-block px-3 sm:px-4 py-1.5 rounded-full border border-primary/30 bg-primary/10 text-primary font-semibold text-xs sm:text-sm mb-4 sm:mb-6 backdrop-blur-sm">
               Established 1933
             </div>
-            <h1 className="text-5xl md:text-7xl font-serif font-bold text-white mb-6 leading-tight">
+            <h1 className="text-3xl sm:text-5xl md:text-7xl font-serif font-bold text-white mb-4 sm:mb-6 leading-tight">
               The Apex Body of <br />
               <span className="text-primary">Non-Ferrous Metals</span>
             </h1>
-            <p className="text-lg md:text-xl text-white/90 mb-8 max-w-2xl font-light leading-relaxed">
+            <p className="text-base sm:text-lg md:text-xl text-white/90 mb-6 sm:mb-8 max-w-2xl font-light leading-relaxed">
               Representing a vast spectrum of the trade and industry. A legacy of excellence powering the national economy with over 725 members across India.
             </p>
-            <div className="flex flex-wrap gap-4">
-              <Button size="lg" className="bg-primary text-white rounded-full px-8 hover:shadow-lg hover:shadow-primary/25 hover:bg-primary/90" asChild>
+            <div className="flex flex-wrap gap-3 sm:gap-4">
+              <Button size="lg" className="bg-primary text-white rounded-full px-6 sm:px-8 hover:shadow-lg hover:shadow-primary/25 hover:bg-primary/90" asChild>
                 <Link href="/about">Discover Our Legacy <ArrowRight className="ml-2 w-4 h-4" /></Link>
               </Button>
-              <Button size="lg" variant="outline" className="rounded-full px-8 bg-white/10 border-white/30 text-white hover:bg-white/20" asChild>
+              <Button size="lg" variant="outline" className="rounded-full px-6 sm:px-8 bg-white/10 border-white/30 text-white hover:bg-white/20" asChild>
                 <Link href="/products">View Core Metals</Link>
               </Button>
             </div>
@@ -49,7 +50,7 @@ export default function Home() {
       </section>
 
       {/* STATS SECTION */}
-      <section className="py-20 bg-background relative -mt-10 z-20">
+      <section className="py-12 sm:py-20 bg-background relative -mt-10 z-20">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
             {[
@@ -73,12 +74,12 @@ export default function Home() {
       </section>
 
       {/* ANNOUNCEMENTS */}
-      <section className="py-24 bg-white/50">
+      <section className="py-14 sm:py-24 bg-white/50">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="flex flex-col md:flex-row justify-between items-end mb-12">
+          <div className="flex flex-col md:flex-row justify-between items-end mb-8 sm:mb-12">
             <div>
               <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-2">Notice Board</h2>
-              <h3 className="text-4xl font-serif font-bold text-foreground">Latest Announcements</h3>
+              <h3 className="text-3xl sm:text-4xl font-serif font-bold text-foreground">Latest Announcements</h3>
             </div>
           </div>
 
@@ -112,12 +113,19 @@ export default function Home() {
       </section>
 
       {/* WHY JOIN BME */}
-      <section className="py-24 bg-gradient-dark text-white overflow-hidden">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="space-y-8 relative">
+      <section className="py-14 sm:py-24 bg-gradient-dark text-white overflow-hidden relative">
+        <div className="absolute inset-0 z-0">
+          <img
+            src={bmeConclaveImg}
+            alt="BME Conclave"
+            className="w-full h-full object-cover opacity-15"
+          />
+        </div>
+        <div className="container mx-auto px-4 md:px-6 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 sm:gap-16 items-center">
+            <div className="space-y-6 sm:space-y-8 relative">
               <div className="absolute -left-12 -top-12 w-64 h-64 bg-primary/20 rounded-full blur-3xl pointer-events-none"></div>
-              <h2 className="text-4xl md:text-5xl font-serif font-bold relative z-10">Why Join <span className="text-primary">BME?</span></h2>
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif font-bold relative z-10">Why Join <span className="text-primary">BME?</span></h2>
               
               <div className="space-y-6 relative z-10">
                 {[
@@ -125,12 +133,12 @@ export default function Home() {
                   { title: "Powerful Representation", desc: "Strong voice at Central and State Government levels." },
                   { title: "Knowledge & Networking", desc: "National trade fairs, exhibitions, and technical seminars." }
                 ].map((item, i) => (
-                  <div key={i} className="flex gap-4 p-4 rounded-2xl hover:bg-white/5 border border-transparent hover:border-white/10 transition-colors">
-                    <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+                  <div key={i} className="flex gap-3 sm:gap-4 p-3 sm:p-4 rounded-2xl hover:bg-white/5 border border-transparent hover:border-white/10 transition-colors">
+                    <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
                       <div className="w-4 h-4 rounded-full bg-primary"></div>
                     </div>
                     <div>
-                      <h4 className="text-xl font-bold font-serif mb-2">{item.title}</h4>
+                      <h4 className="text-lg sm:text-xl font-bold font-serif mb-1 sm:mb-2">{item.title}</h4>
                       <p className="text-white/70">{item.desc}</p>
                     </div>
                   </div>
@@ -141,8 +149,8 @@ export default function Home() {
             <div className="relative">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10">
                 <img 
-                  src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=1000" 
-                  alt="Metals Trading Business"
+                  src={bmeConclaveImg}
+                  alt="BME Conclave Event"
                   className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
                 />
               </div>
@@ -157,10 +165,10 @@ export default function Home() {
       </section>
 
       {/* TESTIMONIALS */}
-      <section className="py-24 bg-background">
+      <section className="py-14 sm:py-24 bg-background">
         <div className="container mx-auto px-4 md:px-6 text-center">
           <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-2">Member Voices</h2>
-          <h3 className="text-4xl font-serif font-bold text-foreground mb-16">What Our Members Say</h3>
+          <h3 className="text-3xl sm:text-4xl font-serif font-bold text-foreground mb-10 sm:mb-16">What Our Members Say</h3>
 
           <Carousel className="w-full max-w-4xl mx-auto">
             <CarouselContent>
@@ -188,12 +196,12 @@ export default function Home() {
       </section>
 
       {/* CONTACT / INQUIRY */}
-      <section className="py-24 bg-white border-t border-border">
+      <section className="py-14 sm:py-24 bg-white border-t border-border">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 sm:gap-16">
             <div>
               <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-2">Connect With Us</h2>
-              <h3 className="text-4xl font-serif font-bold text-foreground mb-6">Get In Touch</h3>
+              <h3 className="text-3xl sm:text-4xl font-serif font-bold text-foreground mb-6">Get In Touch</h3>
               <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
                 Whether you have an inquiry, need market data, or want to explore membership, our team is ready to assist you with dedicated support and guidance.
               </p>

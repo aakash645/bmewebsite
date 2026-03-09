@@ -3,11 +3,11 @@ import { Shield, Target, Calendar } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
-// Import images
 import bme4 from "@assets/bme4_1773052578114.jpeg";
 import bme6 from "@assets/bme6_1773052578115.jpeg";
 import bme7 from "@assets/bme7_1773052578116.jpeg";
 import bme8 from "@assets/bme8_1773052578116.jpeg";
+import bme1 from "@assets/bme1_1773052578105.jpeg";
 
 export default function Conclave() {
   return (
@@ -15,15 +15,15 @@ export default function Conclave() {
       <PageHero 
         title="BME Conclave 2025" 
         subtitle="April 8-9, 2025 — The flagship annual gathering of the non-ferrous metals industry."
-        backgroundImage="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2000"
+        backgroundImage={bme1}
         category="Flagship Event"
       />
 
-      <section className="py-24 bg-background">
+      <section className="py-12 md:py-24 bg-background">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="space-y-8">
-              <h2 className="text-4xl md:text-5xl font-serif font-bold leading-tight">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-16 items-center">
+            <div className="space-y-6 md:space-y-8">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-serif font-bold leading-tight">
                 Shaping the <span className="text-primary">Future</span> of Non-Ferrous Metals
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
@@ -77,16 +77,16 @@ export default function Conclave() {
       </section>
 
       {/* Past Conclaves Highlights */}
-      <section className="py-24 bg-background">
+      <section className="py-12 md:py-24 bg-background">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-serif font-bold mb-4">Past Conclaves Highlights</h2>
+          <div className="text-center mb-8 md:mb-16">
+            <h2 className="text-3xl md:text-4xl font-serif font-bold mb-4">Past Conclaves Highlights</h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               Relive the memorable moments from our recent conclaves showcasing industry excellence and collaboration.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-8">
             {[
               { 
                 title: "Conclave 2024 - Grand Stage",
@@ -109,8 +109,8 @@ export default function Conclave() {
                 image: bme8
               },
             ].map((highlight, i) => (
-              <Card key={i} className="group border-2 border-primary/10 hover:border-primary hover:shadow-2xl transition-all overflow-hidden">
-                <div className="relative h-64 overflow-hidden">
+              <Card key={i} className="group border-2 border-primary/10 hover:border-primary hover:shadow-2xl transition-all overflow-hidden" data-testid={`card-highlight-${i}`}>
+                <div className="relative h-48 sm:h-56 md:h-64 overflow-hidden">
                   <img 
                     src={highlight.image} 
                     alt={highlight.title}

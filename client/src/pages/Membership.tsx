@@ -2,6 +2,7 @@ import PageHero from "@/components/PageHero";
 import { CheckCircle2, Building2, UserPlus, FileCheck, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import bme2 from "@assets/bme2_1773052578113.jpeg";
 
 export default function Membership() {
   return (
@@ -9,7 +10,7 @@ export default function Membership() {
       <PageHero 
         title="Become a Member" 
         subtitle="Join the most influential network of non-ferrous metal traders and industries in India."
-        backgroundImage="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2000"
+        backgroundImage={bme2}
         category="Join BME"
       />
 
@@ -38,29 +39,29 @@ export default function Membership() {
               </ul>
               <Button size="lg" className="bg-primary text-white rounded-full px-10 hover:bg-primary/90">Download Application Form</Button>
             </div>
-            <div className="grid grid-cols-2 gap-6">
+            <div className="grid grid-cols-2 gap-4 md:gap-6">
               <div className="space-y-6 pt-8">
-                <Card className="bg-primary/10 border-2 border-primary/30 p-8 text-center hover:shadow-lg transition-all">
-                  <Building2 className="w-12 h-12 text-primary mx-auto mb-4" />
-                  <h4 className="font-bold font-serif text-lg">Industries</h4>
-                  <p className="text-sm text-muted-foreground mt-2">Manufacturing & Trading</p>
+                <Card className="bg-primary/10 border-2 border-primary/30 p-4 md:p-8 text-center hover:shadow-lg transition-all">
+                  <Building2 className="w-10 h-10 md:w-12 md:h-12 text-primary mx-auto mb-3 md:mb-4" />
+                  <h4 className="font-bold font-serif text-base md:text-lg">Industries</h4>
+                  <p className="text-xs md:text-sm text-muted-foreground mt-2">Manufacturing & Trading</p>
                 </Card>
-                <Card className="bg-accent/10 border-2 border-accent/30 p-8 text-center hover:shadow-lg transition-all">
-                  <UserPlus className="w-12 h-12 text-accent mx-auto mb-4" />
-                  <h4 className="font-bold font-serif text-lg">Traders</h4>
-                  <p className="text-sm text-muted-foreground mt-2">Metals & Import/Export</p>
+                <Card className="bg-accent/10 border-2 border-accent/30 p-4 md:p-8 text-center hover:shadow-lg transition-all">
+                  <UserPlus className="w-10 h-10 md:w-12 md:h-12 text-accent mx-auto mb-3 md:mb-4" />
+                  <h4 className="font-bold font-serif text-base md:text-lg">Traders</h4>
+                  <p className="text-xs md:text-sm text-muted-foreground mt-2">Metals & Import/Export</p>
                 </Card>
               </div>
               <div className="space-y-6">
-                <Card className="bg-primary/10 border-2 border-primary/30 p-8 text-center hover:shadow-lg transition-all">
-                  <FileCheck className="w-12 h-12 text-primary mx-auto mb-4" />
-                  <h4 className="font-bold font-serif text-lg">Brokers</h4>
-                  <p className="text-sm text-muted-foreground mt-2">Trading & Dealership</p>
+                <Card className="bg-primary/10 border-2 border-primary/30 p-4 md:p-8 text-center hover:shadow-lg transition-all">
+                  <FileCheck className="w-10 h-10 md:w-12 md:h-12 text-primary mx-auto mb-3 md:mb-4" />
+                  <h4 className="font-bold font-serif text-base md:text-lg">Brokers</h4>
+                  <p className="text-xs md:text-sm text-muted-foreground mt-2">Trading & Dealership</p>
                 </Card>
-                <Card className="bg-accent/10 border-2 border-accent/30 p-8 text-center hover:shadow-lg transition-all">
-                  <Zap className="w-12 h-12 text-accent mx-auto mb-4" />
-                  <h4 className="font-bold font-serif text-lg">Exporters</h4>
-                  <p className="text-sm text-muted-foreground mt-2">Global Trade Partners</p>
+                <Card className="bg-accent/10 border-2 border-accent/30 p-4 md:p-8 text-center hover:shadow-lg transition-all">
+                  <Zap className="w-10 h-10 md:w-12 md:h-12 text-accent mx-auto mb-3 md:mb-4" />
+                  <h4 className="font-bold font-serif text-base md:text-lg">Exporters</h4>
+                  <p className="text-xs md:text-sm text-muted-foreground mt-2">Global Trade Partners</p>
                 </Card>
               </div>
             </div>
@@ -72,7 +73,7 @@ export default function Membership() {
               <h3 className="text-3xl font-serif font-bold mb-4">Membership Categories</h3>
               <p className="text-muted-foreground text-lg max-w-2xl mx-auto">Flexible membership options designed to meet the needs of organizations at all scales</p>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
               {[
                 { cat: "Annual Membership", desc: "Year-on-year membership with regular market access, pricing updates, and participation in BME events and conferences." },
                 { cat: "Life Membership", desc: "Lifetime membership with all privileges, priority access to events, and perpetual market intelligence benefits." },
