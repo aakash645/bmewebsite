@@ -1,5 +1,5 @@
 import PageHero from "@/components/PageHero";
-import { CheckCircle2, Building2, UserPlus, FileCheck } from "lucide-react";
+import { CheckCircle2, Building2, UserPlus, FileCheck, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
@@ -9,7 +9,7 @@ export default function Membership() {
       <PageHero 
         title="Become a Member" 
         subtitle="Join the most influential network of non-ferrous metal traders and industries in India."
-        backgroundImage="https://images.unsplash.com/photo-1600880210830-80b41c6666c6?auto=format&fit=crop&q=80&w=2000"
+        backgroundImage="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2000"
         category="Join BME"
       />
 
@@ -19,45 +19,75 @@ export default function Membership() {
             <div className="space-y-8">
               <h2 className="text-4xl font-serif font-bold">Why Join BME?</h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Membership with Bombay Metal Exchange Ltd. offers unparalleled access to market intelligence, government representation, and a nationwide network of industry leaders.
+                Membership with Bombay Metal Exchange Ltd. offers unparalleled access to market intelligence, government representation, and a nationwide network of industry leaders spanning over 600 member organizations.
               </p>
               <ul className="space-y-4">
                 {[
                   "Access to Benchmark Pricing for Copper & Zinc",
-                  "Representation in FICCI, ASSOCHAM, and IMC",
+                  "Powerful Representation in FICCI, ASSOCHAM, and IMC",
                   "Arbitration & Mediation services for trade disputes",
-                  "Invitation to National & International Trade Fairs",
-                  "Real-time updates via BME Mobile App",
+                  "Invitations to National & International Trade Fairs",
+                  "Real-time market updates via BME Mobile App",
+                  "Networking with 600+ industry leaders across India",
                 ].map((benefit, i) => (
                   <li key={i} className="flex items-center gap-3">
-                    <CheckCircle2 className="w-5 h-5 text-primary" />
-                    <span className="font-medium">{benefit}</span>
+                    <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
+                    <span className="font-medium text-foreground">{benefit}</span>
                   </li>
                 ))}
               </ul>
-              <Button size="lg" className="bg-gradient-copper rounded-full px-10">Download Application Form</Button>
+              <Button size="lg" className="bg-primary text-white rounded-full px-10 hover:bg-primary/90">Download Application Form</Button>
             </div>
-            <div className="grid grid-cols-2 gap-4">
-              <div className="space-y-4 pt-12">
-                <Card className="bg-muted/30 border-none p-6 text-center">
-                  <Building2 className="w-10 h-10 text-primary mx-auto mb-4" />
-                  <h4 className="font-bold">Industries</h4>
+            <div className="grid grid-cols-2 gap-6">
+              <div className="space-y-6 pt-8">
+                <Card className="bg-primary/10 border-2 border-primary/30 p-8 text-center hover:shadow-lg transition-all">
+                  <Building2 className="w-12 h-12 text-primary mx-auto mb-4" />
+                  <h4 className="font-bold font-serif text-lg">Industries</h4>
+                  <p className="text-sm text-muted-foreground mt-2">Manufacturing & Trading</p>
                 </Card>
-                <Card className="bg-primary/10 border-none p-6 text-center">
-                  <UserPlus className="w-10 h-10 text-primary mx-auto mb-4" />
-                  <h4 className="font-bold">Traders</h4>
-                </Card>
-              </div>
-              <div className="space-y-4">
-                <Card className="bg-primary/10 border-none p-6 text-center">
-                  <FileCheck className="w-10 h-10 text-primary mx-auto mb-4" />
-                  <h4 className="font-bold">Brokers</h4>
-                </Card>
-                <Card className="bg-muted/30 border-none p-6 text-center">
-                  <Globe className="w-10 h-10 text-primary mx-auto mb-4" />
-                  <h4 className="font-bold">Exporters</h4>
+                <Card className="bg-accent/10 border-2 border-accent/30 p-8 text-center hover:shadow-lg transition-all">
+                  <UserPlus className="w-12 h-12 text-accent mx-auto mb-4" />
+                  <h4 className="font-bold font-serif text-lg">Traders</h4>
+                  <p className="text-sm text-muted-foreground mt-2">Metals & Import/Export</p>
                 </Card>
               </div>
+              <div className="space-y-6">
+                <Card className="bg-primary/10 border-2 border-primary/30 p-8 text-center hover:shadow-lg transition-all">
+                  <FileCheck className="w-12 h-12 text-primary mx-auto mb-4" />
+                  <h4 className="font-bold font-serif text-lg">Brokers</h4>
+                  <p className="text-sm text-muted-foreground mt-2">Trading & Dealership</p>
+                </Card>
+                <Card className="bg-accent/10 border-2 border-accent/30 p-8 text-center hover:shadow-lg transition-all">
+                  <Zap className="w-12 h-12 text-accent mx-auto mb-4" />
+                  <h4 className="font-bold font-serif text-lg">Exporters</h4>
+                  <p className="text-sm text-muted-foreground mt-2">Global Trade Partners</p>
+                </Card>
+              </div>
+            </div>
+          </div>
+
+          {/* Membership Categories */}
+          <div className="mt-24">
+            <div className="text-center mb-16">
+              <h3 className="text-3xl font-serif font-bold mb-4">Membership Categories</h3>
+              <p className="text-muted-foreground text-lg max-w-2xl mx-auto">We welcome organizations of all sizes in the non-ferrous metals sector</p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {[
+                { cat: "Ordinary Membership", desc: "For traders, brokers, and merchants actively engaged in non-ferrous metal trading" },
+                { cat: "Corporate Membership", desc: "For manufacturing units and industrial organizations in the non-ferrous sector" },
+                { cat: "Associate Membership", desc: "For service providers and organizations supporting the metals industry" },
+              ].map((item, i) => (
+                <Card key={i} className="border-2 border-primary/20 hover:border-primary hover:shadow-xl transition-all bg-white">
+                  <CardContent className="p-8 text-center">
+                    <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
+                      <CheckCircle2 className="w-6 h-6 text-primary" />
+                    </div>
+                    <h4 className="text-xl font-serif font-bold mb-3">{item.cat}</h4>
+                    <p className="text-muted-foreground text-sm leading-relaxed">{item.desc}</p>
+                  </CardContent>
+                </Card>
+              ))}
             </div>
           </div>
         </div>
