@@ -5,8 +5,8 @@ import { Button } from "@/components/ui/button";
 
 const events = [
   {
-    title: "BME Conclave 2026",
-    date: "April 8-9, 2026",
+    title: "BME Conclave 2025",
+    date: "April 8-9, 2025",
     location: "Grand Hotel, Mumbai",
     description: "The flagship annual gathering of BME with government officials, industry leaders, and 725+ members. Policy discussions, networking, and the prestigious Dhaturatna Awards.",
     image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1000",

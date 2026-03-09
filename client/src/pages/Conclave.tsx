@@ -13,8 +13,8 @@ export default function Conclave() {
   return (
     <div className="flex flex-col w-full">
       <PageHero 
-        title="BME Conclave 2026" 
-        subtitle="April 8-9, 2026 — The flagship annual gathering of the non-ferrous metals industry."
+        title="BME Conclave 2025" 
+        subtitle="April 8-9, 2025 — The flagship annual gathering of the non-ferrous metals industry."
         backgroundImage="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2000"
         category="Flagship Event"
       />
@@ -50,12 +50,12 @@ export default function Conclave() {
               <div className="flex items-start gap-4 p-6 bg-primary/10 rounded-2xl border-2 border-primary/30">
                 <Calendar className="w-6 h-6 text-primary shrink-0 mt-1" />
                 <div>
-                  <h4 className="font-bold text-foreground">April 8-9, 2026</h4>
+                  <h4 className="font-bold text-foreground">April 8-9, 2025</h4>
                   <p className="text-sm text-muted-foreground">Mark your calendar for BME's premier annual event</p>
                 </div>
               </div>
 
-              <Button size="lg" className="bg-primary text-white rounded-full px-10 hover:bg-primary/90">Register for 2026 Conclave</Button>
+              <Button size="lg" className="bg-primary text-white rounded-full px-10 hover:bg-primary/90">Register for 2025 Conclave</Button>
             </div>
 
             <div className="relative">
