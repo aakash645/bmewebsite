@@ -5,24 +5,24 @@ import { Button } from "@/components/ui/button";
 
 const events = [
   {
-    title: "National Trade Fair 2026",
-    date: "April 15-18, 2026",
-    location: "Pragati Maidan, New Delhi",
-    description: "The largest gathering of non-ferrous metal traders and industrial giants in Asia. Showcase your products, network with 600+ members, and explore market opportunities.",
+    title: "BME Conclave 2026",
+    date: "April 8-9, 2026",
+    location: "Grand Hotel, Mumbai",
+    description: "The flagship annual gathering of BME with government officials, industry leaders, and 600+ members. Policy discussions, networking, and the prestigious Dhaturatna Awards.",
     image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1000",
   },
   {
-    title: "Technical Seminar: Copper Alloys",
-    date: "May 10, 2026",
-    location: "BME Conference Hall, Mumbai",
-    description: "In association with Indian Copper Development Centre. Exploring advanced smelting techniques, quality control, and international standards for copper products.",
+    title: "BME-Cyclothon",
+    date: "Monthly",
+    location: "Mumbai & Regional Centers",
+    description: "Promoting health and wellness among BME community members. A fun cycling event that brings together traders, brokers, and industry professionals for social responsibility.",
     image: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=1000",
   },
   {
-    title: "Zonal Chapter Meet: Gujarat",
-    date: "June 05, 2026",
-    location: "The Grand Bhagwati, Ahmedabad",
-    description: "Expanding our pan-India presence with regional focus on the Gujarat industrial belt. Discuss regional challenges and opportunities in non-ferrous metals.",
+    title: "BME Diwali Functions",
+    date: "October-November 2026",
+    location: "BME House, Mumbai & Zonal Chapters",
+    description: "Celebration of the festival of lights with BME family. Networking events, cultural programs, and traditional festivities celebrating our industry community.",
     image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1000",
   }
 ];
@@ -32,7 +32,7 @@ export default function Events() {
     <div className="flex flex-col w-full">
       <PageHero 
         title="Events & Exhibitions" 
-        subtitle="Stay updated with our national trade fairs, technical seminars, and networking events."
+        subtitle="Stay updated with our conclave, cyclothon, annual meetings, and networking events."
         backgroundImage="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2000"
         category="Calendar"
       />
@@ -84,14 +84,14 @@ export default function Events() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { title: "Trade Fair 2025", img: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=600" },
-              { title: "Copper Seminar", img: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=600" },
-              { title: "Awards Ceremony", img: "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&q=80&w=600" },
+              { title: "BME Conclave 2025", img: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=600" },
+              { title: "Cyclothon Event", img: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=600" },
+              { title: "Diwali Celebrations", img: "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&q=80&w=600" },
               { title: "Industry Meet", img: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=600" },
-              { title: "Exhibition 2024", img: "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&q=80&w=600" },
+              { title: "AGM 2024", img: "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&q=80&w=600" },
               { title: "Member Gathering", img: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=600" },
-              { title: "Zinc Conference", img: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=600" },
-              { title: "Regional Meet", img: "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&q=80&w=600" },
+              { title: "Zonal Meet", img: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=600" },
+              { title: "Awards Night", img: "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&q=80&w=600" },
             ].map((item, i) => (
               <div key={i} className="aspect-square rounded-2xl overflow-hidden shadow-md group relative">
                 <img 

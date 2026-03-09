@@ -40,11 +40,11 @@ export default function Footer() {
             <ul className="space-y-3 text-sm text-white/80">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
-                <span>88/90 Tower Building, 2nd Floor,<br />Kika Street, Gulalwadi<br />Mumbai - 400 004</span>
+                <span>BME House, 88/90, 1st Floor,<br />Kika Street, Gulalwadi<br />Mumbai - 400 004</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-primary shrink-0" />
-                <span>+91 22 2342 0267</span>
+                <span>022 4960 5039</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-primary shrink-0" />

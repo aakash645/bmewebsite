@@ -1,5 +1,5 @@
 import PageHero from "@/components/PageHero";
-import { Shield, Target, Trophy, Award } from "lucide-react";
+import { Shield, Target, Trophy, Award, Calendar, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
@@ -7,8 +7,8 @@ export default function Conclave() {
   return (
     <div className="flex flex-col w-full">
       <PageHero 
-        title="Annual Conclave" 
-        subtitle="A prestigious gathering of industry titans, policy makers, and pioneers in the non-ferrous metals sector."
+        title="BME Conclave 2026" 
+        subtitle="April 8-9, 2026 — The flagship annual gathering of the non-ferrous metals industry."
         backgroundImage="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2000"
         category="Flagship Event"
       />
@@ -21,7 +21,7 @@ export default function Conclave() {
                 Shaping the <span className="text-primary">Future</span> of Non-Ferrous Metals
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                The BME Annual Conclave is the most anticipated event in the industry calendar. It serves as a catalyst for innovation, collaboration, and strategic growth across the non-ferrous metals sector.
+                The BME Conclave is the most anticipated event in the industry calendar. Bringing together government officials, industry titans, and 600+ members for policy discussions, strategic insights, and networking opportunities.
               </p>
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -38,6 +38,14 @@ export default function Conclave() {
                     <h4 className="font-bold text-foreground mb-1">Market Trends</h4>
                     <p className="text-sm text-muted-foreground">Global supply chain analysis</p>
                   </div>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4 p-6 bg-primary/10 rounded-2xl border-2 border-primary/30">
+                <Calendar className="w-6 h-6 text-primary shrink-0 mt-1" />
+                <div>
+                  <h4 className="font-bold text-foreground">April 8-9, 2026</h4>
+                  <p className="text-sm text-muted-foreground">Mark your calendar for BME's premier annual event</p>
                 </div>
               </div>
 
@@ -69,7 +77,7 @@ export default function Conclave() {
             <Trophy className="w-16 h-16 text-primary mx-auto mb-8" />
             <h2 className="text-4xl font-serif font-bold mb-4 text-white">Honouring Excellence: The Dhaturatna Award</h2>
             <p className="text-xl text-white/90 leading-relaxed max-w-3xl mx-auto">
-              BME proudly confers the prestigious "Dhaturatna" award during the conclave upon distinguished personalities for their immense contribution to the non-ferrous metals industry.
+              BME proudly confers the prestigious "Dhaturatna" award during the Conclave upon distinguished personalities for their immense contribution to the non-ferrous metals industry.
             </p>
           </div>
 

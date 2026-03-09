@@ -1,14 +1,34 @@
 import PageHero from "@/components/PageHero";
 import { Card, CardContent } from "@/components/ui/card";
-import { Award, Briefcase, ChevronRight } from "lucide-react";
 
 export default function Directors() {
+  const officeBarers = [
+    { name: "Shri Sushil R. Kothari", role: "President" },
+    { name: "Shri Rikab V. Mehta", role: "Chairman Emeritus" },
+    { name: "Shri Mahendra K. Mehta", role: "Sr. Vice President" },
+    { name: "Shri Manish P. Jain", role: "Vice President" },
+    { name: "Shri Atul L. Goyal", role: "Hon. Secretary / Director" },
+    { name: "Shri Alpesh P. Munot", role: "Treasurer / Director" },
+    { name: "Shri Mihir R. Parikh", role: "Hon. Jt. Secretary / Director" },
+    { name: "Shri Sandeep T. Jain", role: "Imm. Past President / Director" },
+  ];
+
+  const directors = [
+    { name: "Shri Hemant K. Parekh", role: "Past President / Director" },
+    { name: "Shri Abhineet V. Aggarwal", role: "Director" },
+    { name: "Shri Amit R. Sangai", role: "Director" },
+    { name: "Shri Gautam P. Parolia", role: "Director" },
+    { name: "Shri Gautam N. Jain", role: "Director" },
+    { name: "Shri Chirag D. Majithia", role: "Director" },
+    { name: "Shri Akash S. Shah", role: "Director" },
+  ];
+
   return (
     <div className="flex flex-col w-full">
       <PageHero 
         title="Board of Directors" 
         subtitle="Visionary leaders guiding BME towards a sustainable future."
-        backgroundImage="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=2000"
+        backgroundImage="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2000"
         category="Governance"
       />
 
@@ -17,37 +37,39 @@ export default function Directors() {
           <div className="relative z-10 max-w-3xl">
             <h3 className="text-3xl font-serif font-bold mb-6 text-primary">Commitment to Excellence</h3>
             <p className="text-lg leading-relaxed text-white/80 mb-8">
-              Our directors uphold the ideals of our forebearers, ensuring BME remains at the forefront of innovation while honoring traditions.
+              Our board members uphold the ideals of BME's forebearers, ensuring we remain at the forefront of innovation while honoring over 90 years of tradition and excellence in the non-ferrous metals industry.
             </p>
-            <blockquote className="border-l-4 border-primary pl-6 py-2 italic font-serif text-xl text-white/90">
-              "The woods are lovely, dark and deep, But I have promises to keep, And miles to go before I sleep…"
-            </blockquote>
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {[
-            { role: "Vice President", area: "Western Region" },
-            { role: "Vice President", area: "Northern Region" },
-            { role: "Secretary", area: "Administration" },
-            { role: "Treasurer", area: "Finance" },
-            { role: "Director", area: "Market Intelligence" },
-            { role: "Director", area: "Policy Advocacy" },
-          ].map((member, i) => (
-            <Card key={i} className="group hover:shadow-2xl transition-all border-none bg-white p-2">
-              <CardContent className="p-8 bg-gradient-to-b from-white to-muted/20 rounded-2xl h-full">
-                <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
-                  <Briefcase className="w-8 h-8 text-primary group-hover:text-white" />
-                </div>
-                <h4 className="text-xl font-bold font-serif mb-1">Office Bearer</h4>
-                <p className="text-primary font-medium mb-4">{member.role}</p>
-                <div className="flex items-center text-sm text-muted-foreground border-t pt-4">
-                  <span className="flex-1 uppercase tracking-widest text-[10px] font-bold">{member.area}</span>
-                  <ChevronRight className="w-4 h-4 opacity-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all" />
-                </div>
-              </CardContent>
-            </Card>
-          ))}
+        {/* Office Bearers */}
+        <div className="mb-24">
+          <h2 className="text-4xl font-serif font-bold mb-12 text-center">Office Bearers</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {officeBarers.map((member, i) => (
+              <Card key={i} className="group hover:shadow-xl transition-all border-2 border-primary/10 hover:border-primary bg-white">
+                <CardContent className="p-6">
+                  <h4 className="text-lg font-serif font-bold text-foreground mb-1">{member.name}</h4>
+                  <p className="text-sm text-primary font-semibold leading-relaxed">{member.role}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+
+        {/* Board Directors */}
+        <div>
+          <h2 className="text-4xl font-serif font-bold mb-12 text-center">Board Directors</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {directors.map((member, i) => (
+              <Card key={i} className="group hover:shadow-xl transition-all border-2 border-accent/10 hover:border-accent bg-white">
+                <CardContent className="p-6">
+                  <h4 className="text-lg font-serif font-bold text-foreground mb-1">{member.name}</h4>
+                  <p className="text-sm text-accent font-semibold leading-relaxed">{member.role}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
         </div>
       </div>
     </div>

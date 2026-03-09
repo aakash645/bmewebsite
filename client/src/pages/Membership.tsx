@@ -70,13 +70,13 @@ export default function Membership() {
           <div className="mt-24">
             <div className="text-center mb-16">
               <h3 className="text-3xl font-serif font-bold mb-4">Membership Categories</h3>
-              <p className="text-muted-foreground text-lg max-w-2xl mx-auto">We welcome organizations of all sizes in the non-ferrous metals sector</p>
+              <p className="text-muted-foreground text-lg max-w-2xl mx-auto">Flexible membership options designed to meet the needs of organizations at all scales</p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {[
-                { cat: "Ordinary Membership", desc: "For traders, brokers, and merchants actively engaged in non-ferrous metal trading" },
-                { cat: "Corporate Membership", desc: "For manufacturing units and industrial organizations in the non-ferrous sector" },
-                { cat: "Associate Membership", desc: "For service providers and organizations supporting the metals industry" },
+                { cat: "Annual Membership", desc: "Year-on-year membership with regular market access, pricing updates, and participation in BME events and conferences." },
+                { cat: "Life Membership", desc: "Lifetime membership with all privileges, priority access to events, and perpetual market intelligence benefits." },
+                { cat: "International Membership", desc: "For overseas trading partners and exporters to access BME market data, benchmarks, and global trade networking." },
               ].map((item, i) => (
                 <Card key={i} className="border-2 border-primary/20 hover:border-primary hover:shadow-xl transition-all bg-white">
                   <CardContent className="p-8 text-center">

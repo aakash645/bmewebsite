@@ -8,7 +8,7 @@ export default function About() {
       <PageHero 
         title="Our Heritage" 
         subtitle="From a modest beginning in 1933 to a powerhouse of over 600 members across India."
-        backgroundImage="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=2000"
+        backgroundImage="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2000"
         category="Our Legacy"
       />
 
@@ -48,7 +48,7 @@ export default function About() {
               <div className="text-sm uppercase tracking-wider text-white/70">Years</div>
             </div>
             <div>
-              <div className="text-5xl font-bold font-serif text-primary mb-2">5+</div>
+              <div className="text-5xl font-bold font-serif text-primary mb-2">4+</div>
               <div className="text-sm uppercase tracking-wider text-white/70">Zones</div>
             </div>
           </div>

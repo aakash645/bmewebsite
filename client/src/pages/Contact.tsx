@@ -27,7 +27,7 @@ export default function Contact() {
                       <h4 className="font-bold text-lg text-foreground mb-1">Address</h4>
                       <p className="text-muted-foreground font-medium">
                         Bombay Metal Exchange Ltd.<br />
-                        88/90, Tower Building, 2nd Floor,<br />
+                        BME House, 88/90, 1st Floor,<br />
                         Kika Street, Gulalwadi,<br />
                         Mumbai - 400 004, Maharashtra, India
                       </p>
@@ -40,7 +40,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <h4 className="font-bold text-lg text-foreground mb-1">Phone</h4>
-                      <p className="text-muted-foreground font-medium">+91 22 2342 0267<br />+91 22 2342 3447</p>
+                      <p className="text-muted-foreground font-medium">022 4960 5039<br />022 2242 1964</p>
                     </div>
                   </div>
 
@@ -50,7 +50,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <h4 className="font-bold text-lg text-foreground mb-1">Email</h4>
-                      <p className="text-muted-foreground font-medium">info@bme.in<br />contact@bombaymetal.org</p>
+                      <p className="text-muted-foreground font-medium">info@bme.in<br />membership@bme.in</p>
                     </div>
                   </div>
 
@@ -105,7 +105,7 @@ export default function Contact() {
           loading="lazy"
           allowFullScreen
           referrerPolicy="no-referrer-when-downgrade"
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.7633033865676!2d72.82868!3d19.02263!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c8e8e8e8e8ed%3A0x3be7c8e8e8e8e8ed!2s88%2F90%20Tower%20Building%2C%202nd%20Floor%2C%20Kika%20Street%2C%20Gulalwadi%2C%20Mumbai%20400004!5e0!3m2!1sen!2sin!4v1234567890"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.7633033865676!2d72.82868!3d19.02263!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c8e8e8e8e8ed%3A0x3be7c8e8e8e8e8ed!2s88%2F90%20Tower%20Building%2C%201st%20Floor%2C%20Kika%20Street%2C%20Gulalwadi%2C%20Mumbai%20400004!5e0!3m2!1sen!2sin!4v1234567890"
         ></iframe>
       </section>
     </div>
