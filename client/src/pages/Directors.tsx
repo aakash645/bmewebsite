@@ -4,6 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 // Import images
 import sushilKothariImg from "@assets/Sushil_Kothari_F_1773049201801.jpg";
 import rikabMehtaImg from "@assets/Rikab_Mehta_1_1773049201800.png";
+import mahendraKMehtaImg from "@assets/mk_mehta_1773049438092.png";
 import manishJainImg from "@assets/Manish_Jain_1773049201799.jpg";
 import atulGoyalImg from "@assets/Atul_Goyal_1773049201794.png";
 import alpeshMunotImg from "@assets/alpesh_munot_1773049201793.png";
@@ -20,7 +21,7 @@ export default function Directors() {
   const officeBarers = [
     { name: "Shri Sushil R. Kothari", role: "President", image: sushilKothariImg },
     { name: "Shri Rikab V. Mehta", role: "Chairman Emeritus", image: rikabMehtaImg },
-    { name: "Shri Mahendra K. Mehta", role: "Sr. Vice President", image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=400" },
+    { name: "Shri Mahendra K. Mehta", role: "Sr. Vice President", image: mahendraKMehtaImg },
     { name: "Shri Manish P. Jain", role: "Vice President", image: manishJainImg },
     { name: "Shri Atul L. Goyal", role: "Hon. Secretary / Director", image: atulGoyalImg },
     { name: "Shri Alpesh P. Munot", role: "Treasurer / Director", image: alpeshMunotImg },
