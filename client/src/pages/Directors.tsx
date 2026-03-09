@@ -1,6 +1,7 @@
 import PageHero from "@/components/PageHero";
 import { Card, CardContent } from "@/components/ui/card";
 import bme12 from "@assets/bme12_1773052578118.jpeg";
+import hemantPareikhImg from "@assets/Hemant_K_Parekh_1773057523566.png";
 
 // Import images
 import sushilKothariImg from "@assets/Sushil_Kothari_F_1773049201801.jpg";
@@ -31,7 +32,7 @@ export default function Directors() {
   ];
 
   const directors = [
-    { name: "Shri Hemant K. Parekh", role: "Past President / Director", image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400" },
+    { name: "Shri Hemant K. Parekh", role: "Past President / Director", image: hemantPareikhImg },
     { name: "Shri Abhineet V. Aggarwal", role: "Director", image: abhineetAggarwalImg },
     { name: "Shri Amit R. Sangai", role: "Director", image: amitSangaiImg },
     { name: "Shri Gautam P. Parolia", role: "Director", image: gautamParoliaImg },
