@@ -34,7 +34,7 @@ export default function Home() {
               <span className="text-primary">Non-Ferrous Metals</span>
             </h1>
             <p className="text-lg md:text-xl text-white/90 mb-8 max-w-2xl font-light leading-relaxed">
-              Representing a vast spectrum of the trade and industry. A legacy of excellence powering the national economy with over 600 members across India.
+              Representing a vast spectrum of the trade and industry. A legacy of excellence powering the national economy with over 725 members across India.
             </p>
             <div className="flex flex-wrap gap-4">
               <Button size="lg" className="bg-primary text-white rounded-full px-8 hover:shadow-lg hover:shadow-primary/25 hover:bg-primary/90" asChild>
