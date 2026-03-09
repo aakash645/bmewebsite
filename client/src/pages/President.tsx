@@ -1,5 +1,6 @@
 import PageHero from "@/components/PageHero";
 import { Quote } from "lucide-react";
+import sushilKothariImg from "@assets/Sushil_Kothari_F_1773049068347.jpg";
 
 export default function President() {
   return (
@@ -17,7 +18,7 @@ export default function President() {
             <div className="grid md:grid-cols-[1fr_2fr]">
               <div className="bg-gradient-to-b from-primary/10 to-primary/5 relative overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=800" 
+                  src={sushilKothariImg}
                   alt="Shri Sushil R. Kothari"
                   className="w-full h-full object-cover min-h-[500px]"
                 />
