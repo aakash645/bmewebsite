@@ -3,6 +3,16 @@ import PageHero from "@/components/PageHero";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
+// Import images
+import bme1 from "@assets/bme1_1773052578105.jpeg";
+import bme2 from "@assets/bme2_1773052578113.jpeg";
+import bme3 from "@assets/bme3_1773052578114.jpeg";
+import bme4 from "@assets/bme4_1773052578114.jpeg";
+import bme5 from "@assets/bme5_1773052578115.jpeg";
+import bme6 from "@assets/bme6_1773052578115.jpeg";
+import bme7 from "@assets/bme7_1773052578116.jpeg";
+import bme8 from "@assets/bme8_1773052578116.jpeg";
+
 const events = [
   {
     title: "BME Conclave 2025",
@@ -84,14 +94,14 @@ export default function Events() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { title: "Copper Trading Meet", img: "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&q=80&w=600" },
-              { title: "Zinc Conference", img: "https://images.unsplash.com/photo-1559027331-c89a0a6b769b?auto=format&fit=crop&q=80&w=600" },
-              { title: "Industry Seminar", img: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=600" },
-              { title: "Members Gathering", img: "https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&q=80&w=600" },
-              { title: "Metal Showcase", img: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=600" },
-              { title: "Trading Floor", img: "https://images.unsplash.com/photo-1447427788708-586f09866e43?auto=format&fit=crop&q=80&w=600" },
-              { title: "Awards Ceremony", img: "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&q=80&w=600" },
-              { title: "Regional Meet", img: "https://images.unsplash.com/photo-1559027331-c89a0a6b769b?auto=format&fit=crop&q=80&w=600" },
+              { title: "Board Meeting - Strategic Discussion", img: bme1 },
+              { title: "LME Strategic Alliance 2005", img: bme2 },
+              { title: "Dhaturatna Award Ceremony", img: bme3 },
+              { title: "BME Conclave 2025 - Main Stage", img: bme4 },
+              { title: "Award Presentation Ceremony", img: bme5 },
+              { title: "Virtual Conclave 2024", img: bme6 },
+              { title: "Conclave 2024 Awards", img: bme7 },
+              { title: "Annual General Meeting", img: bme8 },
             ].map((item, i) => (
               <div key={i} className="aspect-square rounded-2xl overflow-hidden shadow-md group relative">
                 <img 
