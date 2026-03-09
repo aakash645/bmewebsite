@@ -13,15 +13,7 @@ import bmeLogoPath from "@assets/Copper_finish_logo_-_No_BG_1772884011587.png";
 
 const navLinks = [
   { name: "Home", href: "/" },
-  {
-    name: "About Us",
-    children: [
-      { name: "Our Heritage", href: "/about" },
-      { name: "President's Message", href: "/president" },
-      { name: "Board of Directors", href: "/directors" },
-      { name: "Our Team", href: "/team" },
-    ],
-  },
+  { name: "About Us", href: "/about" },
   {
     name: "Activities",
     children: [
