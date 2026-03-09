@@ -1,3 +1,4 @@
+import { useState } from "react";
 import PageHero from "@/components/PageHero";
 import { FileText, Download, Calendar, TrendingUp } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
@@ -15,7 +16,7 @@ const mockCirculars = [
 
 export default function Circulars() {
   const categories = ["All", "Pricing", "Events", "Regulatory", "Government", "Standards"];
-  const [activeCategory, setActiveCategory] = React.useState("All");
+  const [activeCategory, setActiveCategory] = useState("All");
 
   const filteredCirculars = activeCategory === "All" 
     ? mockCirculars 
@@ -77,5 +78,3 @@ export default function Circulars() {
     </div>
   );
 }
-
-import React from 'react';
