@@ -1,6 +1,7 @@
 import PageHero from "@/components/PageHero";
 import { Card, CardContent } from "@/components/ui/card";
 import { Quote } from "lucide-react";
+import { useState, useEffect } from "react";
 
 // Import images
 import sushilKothariImg from "@assets/Sushil_Kothari_F_1773049201801.jpg";
@@ -103,15 +104,7 @@ export default function About() {
               <h3 className="text-3xl font-serif font-bold mb-4">Voice of the Industry</h3>
               <p className="text-muted-foreground">Strong representation at Central and State Government levels.</p>
             </div>
-            <div className="grid md:grid-cols-4 gap-6">
-              {['FICCI', 'ASSOCHAM', 'IMC', 'FAM'].map((org) => (
-                <Card key={org} className="border-t-4 border-t-primary shadow-lg hover:-translate-y-1 transition-transform">
-                  <CardContent className="pt-6 text-center py-8">
-                    <h4 className="text-2xl font-bold font-serif">{org}</h4>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
+            <IndustrySlider />
           </div>
         </div>
 
@@ -295,6 +288,125 @@ export default function About() {
             </div>
           </div>
         </div>
+      </div>
+    </div>
+  );
+}
+
+// Auto-play Slider Component for Industry Organizations
+function IndustrySlider() {
+  const organizations = [
+    {
+      name: "FICCI",
+      fullName: "Federation of Indian Chambers of Commerce and Industry",
+      logo: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=400",
+      ministry: "Ministry of Commerce & Industry"
+    },
+    {
+      name: "ASSOCHAM",
+      fullName: "Associated Chambers of Commerce and Industry of India",
+      logo: "https://images.unsplash.com/photo-1567723552832-a5f70a5e8e8f?auto=format&fit=crop&q=80&w=400",
+      ministry: "Confederation of Industry"
+    },
+    {
+      name: "IMC",
+      fullName: "Indian Metals & Minerals Association",
+      logo: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=400",
+      ministry: "Ministry of Mines"
+    },
+    {
+      name: "FAM",
+      fullName: "Federation of All-India Metal Merchants",
+      logo: "https://images.unsplash.com/photo-1599720775669-d5bcc6f1f54e?auto=format&fit=crop&q=80&w=400",
+      ministry: "Ministry of Commerce"
+    },
+  ];
+
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  // Auto-play effect
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentIndex((prev) => (prev + 1) % organizations.length);
+    }, 4000); // Change slide every 4 seconds
+    return () => clearInterval(interval);
+  }, []);
+
+  const nextSlide = () => {
+    setCurrentIndex((prev) => (prev + 1) % organizations.length);
+  };
+
+  const prevSlide = () => {
+    setCurrentIndex((prev) => (prev - 1 + organizations.length) % organizations.length);
+  };
+
+  const visibleCount = 3; // Show 3 slides at a time
+  const slides = [
+    ...organizations.slice(currentIndex, currentIndex + visibleCount),
+    ...organizations.slice(0, Math.max(0, currentIndex + visibleCount - organizations.length))
+  ];
+
+  return (
+    <div className="relative w-full">
+      {/* Slider Container */}
+      <div className="overflow-hidden">
+        <div className="flex gap-6 transition-transform duration-500">
+          {slides.map((org, idx) => (
+            <div key={idx} className="flex-1 min-w-0">
+              <Card className="border-none shadow-lg hover:shadow-2xl transition-all h-full bg-gradient-to-br from-white to-slate-50">
+                <CardContent className="p-8 flex flex-col justify-center items-center text-center h-full">
+                  <div className="mb-6 w-full h-40 rounded-2xl overflow-hidden bg-gradient-dark flex items-center justify-center">
+                    <img 
+                      src={org.logo} 
+                      alt={org.name}
+                      className="w-full h-full object-cover opacity-80 hover:opacity-100 transition-opacity"
+                    />
+                  </div>
+                  <h4 className="text-2xl font-bold font-serif text-primary mb-2">{org.name}</h4>
+                  <p className="text-sm text-muted-foreground mb-4 leading-relaxed">{org.fullName}</p>
+                  <div className="pt-4 border-t border-border w-full">
+                    <p className="text-xs uppercase tracking-widest font-semibold text-primary">{org.ministry}</p>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Navigation Buttons */}
+      <button
+        onClick={prevSlide}
+        className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-16 md:-translate-x-20 z-10 bg-primary hover:bg-primary/90 text-white rounded-full p-3 transition-all hover:scale-110"
+        aria-label="Previous slide"
+      >
+        <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+        </svg>
+      </button>
+
+      <button
+        onClick={nextSlide}
+        className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-16 md:translate-x-20 z-10 bg-primary hover:bg-primary/90 text-white rounded-full p-3 transition-all hover:scale-110"
+        aria-label="Next slide"
+      >
+        <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+        </svg>
+      </button>
+
+      {/* Dots Indicator */}
+      <div className="flex justify-center gap-2 mt-8">
+        {organizations.map((_, idx) => (
+          <button
+            key={idx}
+            onClick={() => setCurrentIndex(idx)}
+            className={`h-3 rounded-full transition-all ${
+              idx === currentIndex ? 'bg-primary w-8' : 'bg-primary/30 w-3 hover:bg-primary/50'
+            }`}
+            aria-label={`Go to slide ${idx + 1}`}
+          />
+        ))}
       </div>
     </div>
   );
