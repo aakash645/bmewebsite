@@ -3,6 +3,12 @@ import { Shield, Target, Trophy, Award, Calendar, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
+// Import images
+import bme4 from "@assets/bme4_1773052578114.jpeg";
+import bme6 from "@assets/bme6_1773052578115.jpeg";
+import bme7 from "@assets/bme7_1773052578116.jpeg";
+import bme8 from "@assets/bme8_1773052578116.jpeg";
+
 export default function Conclave() {
   return (
     <div className="flex flex-col w-full">
@@ -55,14 +61,14 @@ export default function Conclave() {
             <div className="relative">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl">
                 <img 
-                  src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1000" 
-                  alt="Conclave"
+                  src={bme4}
+                  alt="Conclave 2026"
                   className="w-full h-full object-cover"
                 />
               </div>
               
               <div className="absolute -bottom-6 -right-6 bg-white/95 backdrop-blur-md p-8 rounded-2xl shadow-2xl hidden md:block border-2 border-primary/20">
-                <p className="text-4xl font-serif font-bold text-primary mb-1">90+</p>
+                <p className="text-4xl font-serif font-bold text-primary mb-1">93+</p>
                 <p className="text-sm text-foreground font-semibold tracking-widest uppercase">Years of Impact</p>
               </div>
             </div>
@@ -119,6 +125,58 @@ export default function Conclave() {
                     <p className="font-serif font-bold text-lg text-white">{recipient.name}</p>
                   </div>
                   <p className="text-primary text-sm font-medium leading-relaxed">{recipient.title}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Past Conclaves Highlights */}
+      <section className="py-24 bg-background">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-serif font-bold mb-4">Past Conclaves Highlights</h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              Relive the memorable moments from our recent conclaves showcasing industry excellence and collaboration.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {[
+              { 
+                title: "Conclave 2024 - Grand Stage",
+                description: "Record attendance with keynote speakers and industry leaders presenting strategic insights.",
+                image: bme4
+              },
+              { 
+                title: "Virtual Conclave 2024",
+                description: "Innovative hybrid format bringing together global participants and regional representatives.",
+                image: bme6
+              },
+              { 
+                title: "Conclave 2024 Awards Ceremony",
+                description: "Celebrating distinguished personalities honored for their contributions to the industry.",
+                image: bme7
+              },
+              { 
+                title: "Annual General Meeting",
+                description: "Strategic planning and governance discussions with the executive board and members.",
+                image: bme8
+              },
+            ].map((highlight, i) => (
+              <Card key={i} className="group border-2 border-primary/10 hover:border-primary hover:shadow-2xl transition-all overflow-hidden">
+                <div className="relative h-64 overflow-hidden">
+                  <img 
+                    src={highlight.image} 
+                    alt={highlight.title}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+                </div>
+                <CardContent className="p-6 relative z-10">
+                  <h3 className="text-xl font-serif font-bold mb-2 text-foreground">{highlight.title}</h3>
+                  <p className="text-muted-foreground leading-relaxed">{highlight.description}</p>
                 </CardContent>
               </Card>
             ))}
