@@ -53,8 +53,8 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
             {[
-              { icon: ShieldCheck, title: "90+ Years", desc: "Of Industry Trust" },
-              { icon: Factory, title: "600+", desc: "Active Members" },
+              { icon: ShieldCheck, title: "93+ Years", desc: "Of Industry Trust" },
+              { icon: Factory, title: "725+", desc: "Active Members" },
               { icon: Globe, title: "Pan-India", desc: "Regional Chapters" },
               { icon: Trophy, title: "Benchmark", desc: "Pricing Authority" }
             ].map((stat, i) => (
