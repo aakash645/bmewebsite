@@ -1,5 +1,5 @@
 import PageHero from "@/components/PageHero";
-import { Shield, Target, Trophy, Award, Calendar, MapPin } from "lucide-react";
+import { Shield, Target, Calendar } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
@@ -72,62 +72,6 @@ export default function Conclave() {
                 <p className="text-sm text-foreground font-semibold tracking-widest uppercase">Years of Impact</p>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Dhaturatna Award Section */}
-      <section className="py-24 bg-gradient-dark text-white">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center mb-16">
-            <Trophy className="w-16 h-16 text-primary mx-auto mb-8" />
-            <h2 className="text-4xl font-serif font-bold mb-4 text-white">Honouring Excellence: The Dhaturatna Award</h2>
-            <p className="text-xl text-white/90 leading-relaxed max-w-3xl mx-auto">
-              BME proudly confers the prestigious "Dhaturatna" award during the Conclave upon distinguished personalities for their immense contribution to the non-ferrous metals industry.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              { 
-                name: "Lord Rajkumar Bagri", 
-                title: "Former Chairman, London Metal Exchange",
-                year: "2010",
-                image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400"
-              },
-              { 
-                name: "Shri Anil Agarwal", 
-                title: "Chairman, Vedanta Group",
-                year: "2023",
-                image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=400"
-              },
-              { 
-                name: "Shri Surendrabhai Parikh", 
-                title: "Industry Pioneer",
-                year: "2004",
-                image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400"
-              },
-            ].map((recipient, i) => (
-              <Card key={i} className="bg-white/10 border-2 border-white/20 hover:border-primary hover:bg-white/15 transition-all overflow-hidden">
-                <CardContent className="p-6">
-                  <div className="relative mb-6 overflow-hidden rounded-2xl h-56">
-                    <img 
-                      src={recipient.image} 
-                      alt={recipient.name}
-                      className="w-full h-full object-cover"
-                    />
-                    <div className="absolute top-4 right-4 bg-primary px-4 py-1 rounded-full">
-                      <span className="text-white font-bold text-sm">{recipient.year}</span>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-2 mb-3">
-                    <Award className="w-5 h-5 text-primary" />
-                    <p className="font-serif font-bold text-lg text-white">{recipient.name}</p>
-                  </div>
-                  <p className="text-primary text-sm font-medium leading-relaxed">{recipient.title}</p>
-                </CardContent>
-              </Card>
-            ))}
           </div>
         </div>
       </section>
