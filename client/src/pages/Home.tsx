@@ -116,8 +116,8 @@ export default function Home() {
       <section className="py-14 sm:py-24 bg-gradient-dark text-white overflow-hidden relative">
         <div className="absolute inset-0 z-0">
           <img
-            src={bmeConclaveImg}
-            alt="BME Conclave"
+            src={copperMetalImg}
+            alt="Non-Ferrous Metals"
             className="w-full h-full object-cover opacity-15"
           />
         </div>
@@ -149,8 +149,8 @@ export default function Home() {
             <div className="relative">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10">
                 <img 
-                  src={bmeConclaveImg}
-                  alt="BME Conclave Event"
+                  src={copperMetalImg}
+                  alt="Non-Ferrous Metals"
                   className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
                 />
               </div>
