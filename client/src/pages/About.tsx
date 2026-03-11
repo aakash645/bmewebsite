@@ -68,7 +68,7 @@ export default function About() {
                 The 1955 amalgamation of the Metal Exchange Association and the Metal Traders' Association created the Bombay Metal Exchange Limited, envisioned as an embodiment of unity and growth.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Today, BME stands as the apex body of non-ferrous metals trade with 725+ members, setting benchmark prices and advocating for industry interests at national levels.
+                Today, BME stands as the apex body of non-ferrous metals trade with 800 + active members, setting benchmark prices and advocating for industry interests at national levels.
               </p>
             </div>
             <div className="relative">
@@ -84,7 +84,7 @@ export default function About() {
             <h3 className="text-center text-3xl font-serif mb-12">Our Numbers Speak</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
               <div>
-                <div className="text-5xl font-bold font-serif text-primary mb-2">725+</div>
+                <div className="text-5xl font-bold font-serif text-primary mb-2">800+</div>
                 <div className="text-sm uppercase tracking-wider text-white/70">Members</div>
               </div>
               <div>
@@ -145,7 +145,7 @@ export default function About() {
                       It is a profound honor to serve as the President of the Bombay Metal Exchange Ltd., an institution that has stood as a pillar for over 90 years in the non-ferrous metals industry.
                     </p>
                     <p>
-                      Since our humble beginnings in 1933, BME has evolved into a national powerhouse representing over 725 members across India, setting benchmark prices and advocating for industry interests.
+                      Since our humble beginnings in 1933, BME has evolved into a national powerhouse representing over 800 + active members across India, setting benchmark prices and advocating for industry interests.
                     </p>
                     <div className="pt-4 border-t border-border">
                       <p className="font-semibold text-foreground mb-3">Our Strategic Vision for 2026:</p>

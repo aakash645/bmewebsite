@@ -27,7 +27,7 @@ export default function Conclave() {
                 Shaping the <span className="text-primary">Future</span> of Non-Ferrous Metals
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                The BME Conclave is the most anticipated event in the industry calendar. Bringing together government officials, industry titans, and 725+ members for policy discussions, strategic insights, and networking opportunities.
+                The BME Conclave is the most anticipated event in the industry calendar. Bringing together government officials, industry titans, and 800 + active members for policy discussions, strategic insights, and networking opportunities.
               </p>
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

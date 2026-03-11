@@ -42,7 +42,7 @@ export default function President() {
                     It is a profound honor to serve as the President of the Bombay Metal Exchange Ltd., an institution that has stood as a pillar for over 90 years in the non-ferrous metals industry.
                   </p>
                   <p>
-                    Since our humble beginnings in 1933, BME has evolved into a national powerhouse representing over 725 members across India, setting benchmark prices and advocating for industry interests.
+                    Since our humble beginnings in 1933, BME has evolved into a national powerhouse representing over 800 + active members across India, setting benchmark prices and advocating for industry interests.
                   </p>
                   <div className="pt-4 border-t border-border">
                     <p className="font-semibold text-foreground mb-3">Our Strategic Vision for 2026:</p>

@@ -20,7 +20,7 @@ export default function Membership() {
             <div className="space-y-8">
               <h2 className="text-4xl font-serif font-bold">Why Join BME?</h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Membership with Bombay Metal Exchange Ltd. offers unparalleled access to market intelligence, government representation, and a nationwide network of industry leaders spanning over 725 member organizations.
+                Membership with Bombay Metal Exchange Ltd. offers unparalleled access to market intelligence, government representation, and a nationwide network of industry leaders spanning over 800 + active member organizations.
               </p>
               <ul className="space-y-4">
                 {[
@@ -29,7 +29,7 @@ export default function Membership() {
                   "Arbitration & Mediation services for trade disputes",
                   "Invitations to National & International Trade Fairs",
                   "Real-time market updates via BME Mobile App",
-                  "Networking with 725+ industry leaders across India",
+                  "Networking with 800+ industry leaders across India",
                 ].map((benefit, i) => (
                   <li key={i} className="flex items-center gap-3">
                     <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />

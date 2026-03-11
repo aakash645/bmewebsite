@@ -19,7 +19,7 @@ const events = [
     title: "BME Conclave 2025",
     date: "April 8-9, 2025",
     location: "Grand Hotel, Mumbai",
-    description: "The flagship annual gathering of BME with government officials, industry leaders, and 725+ members. Policy discussions, networking, and the prestigious Dhaturatna Awards.",
+    description: "The flagship annual gathering of BME with government officials, industry leaders, and 800 + active members. Policy discussions, networking, and the prestigious awards.",
     image: bme4,
   },
   {

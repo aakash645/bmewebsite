@@ -55,7 +55,7 @@ export default function Navbar() {
           <img src={bmeLogoPath} alt="BME Logo" className="h-16 w-auto md:h-20" />
           <div className="hidden sm:block">
             <h1 className="font-serif font-bold text-xs md:text-sm leading-none text-foreground">
-              BOMBAY METAL EXCHANGE
+              Bombay Metal Exchange Ltd.
             </h1>
             <p className="text-[0.6rem] md:text-[0.65rem] uppercase tracking-wider text-primary font-semibold">
               Since 1933

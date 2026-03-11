@@ -35,7 +35,7 @@ export default function Home() {
               <span className="text-primary">Non-Ferrous Metals</span>
             </h1>
             <p className="text-base sm:text-lg md:text-xl text-white/90 mb-6 sm:mb-8 max-w-2xl font-light leading-relaxed">
-              Representing a vast spectrum of the trade and industry. A legacy of excellence powering the national economy with over 725 members across India.
+              Representing a vast spectrum of the trade and industry. A legacy of excellence powering the national economy with over 800 + active members across India.
             </p>
             <div className="flex flex-wrap gap-3 sm:gap-4">
               <Button size="lg" className="bg-primary text-white rounded-full px-6 sm:px-8 hover:shadow-lg hover:shadow-primary/25 hover:bg-primary/90" asChild>
@@ -55,7 +55,7 @@ export default function Home() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
             {[
               { icon: ShieldCheck, title: "93+ Years", desc: "Of Industry Trust" },
-              { icon: Factory, title: "725+", desc: "Active Members" },
+              { icon: Factory, title: "800+", desc: "Active Members" },
               { icon: Globe, title: "Pan-India", desc: "Regional Chapters" },
               { icon: Trophy, title: "Benchmark", desc: "Pricing Authority" }
             ].map((stat, i) => (
