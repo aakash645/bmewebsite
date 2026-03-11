@@ -6,6 +6,10 @@ import bme1 from "@assets/bme1_1773052578105.jpeg";
 import bme3 from "@assets/bme3_1773052578114.jpeg";
 import hemantPareikhImg from "@assets/Hemant_K_Parekh_1773057523566.png";
 import copperMetalImg from "@assets/Moffatt-Scrap-Iron-Metal-Campbellville-non-ferrous_1773218278459.jpg";
+import ficciBg from "@assets/FICCI_logo.svg_1773222979760.png";
+import assochamBg from "@assets/ASSOCHAM_New_Logo_1773222953944.jpg";
+import imfaBg from "@assets/IMFA.NS_BIG-9da63c34_1773222953945.png";
+import famBg from "@assets/FAM-LOGO-final4_1773222953945.png";
 
 // Import images
 import sushilKothariImg from "@assets/Sushil_Kothari_F_1773049201801.jpg";
@@ -313,22 +317,26 @@ function IndustrySlider() {
     {
       name: "FICCI",
       fullName: "Federation of Indian Chambers of Commerce and Industry",
-      ministry: "Ministry of Commerce & Industry"
+      ministry: "Ministry of Commerce & Industry",
+      logo: ficciBg
     },
     {
       name: "ASSOCHAM",
       fullName: "Associated Chambers of Commerce and Industry of India",
-      ministry: "Confederation of Industry"
+      ministry: "Confederation of Industry",
+      logo: assochamBg
     },
     {
       name: "IMC",
       fullName: "Indian Metals & Minerals Association",
-      ministry: "Ministry of Mines"
+      ministry: "Ministry of Mines",
+      logo: imfaBg
     },
     {
       name: "FAM",
       fullName: "Federation of All-India Metal Merchants",
-      ministry: "Ministry of Commerce"
+      ministry: "Ministry of Commerce",
+      logo: famBg
     },
   ];
 
@@ -391,8 +399,12 @@ function IndustrySlider() {
             <div key={`${currentIndex}-${idx}`} className="flex-1 min-w-0">
               <Card className="border-none shadow-lg hover:shadow-2xl transition-all h-full bg-gradient-to-br from-white to-slate-50">
                 <CardContent className="p-6 md:p-8 flex flex-col justify-center items-center text-center h-full">
-                  <div className="mb-6 w-full h-40 rounded-2xl overflow-hidden bg-gradient-dark flex items-center justify-center">
-                    <span className="text-4xl md:text-5xl font-bold font-serif text-white/90 tracking-wider">{org.name}</span>
+                  <div className="mb-6 w-full h-40 rounded-2xl overflow-hidden bg-white flex items-center justify-center p-4">
+                    <img 
+                      src={org.logo} 
+                      alt={org.name}
+                      className="h-full w-full object-contain"
+                    />
                   </div>
                   <h4 className="text-xl md:text-2xl font-bold font-serif text-primary mb-2">{org.name}</h4>
                   <p className="text-sm text-muted-foreground mb-4 leading-relaxed">{org.fullName}</p>
