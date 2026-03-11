@@ -23,6 +23,7 @@ const navLinks = [
       { name: "Gallery", href: "/gallery" },
     ],
   },
+  { name: "Conclave 2026", href: "/conclave2026" },
   { name: "Products", href: "/products" },
   { name: "Knowledge Hub", href: "/knowledge" },
   { name: "Membership", href: "/membership" },

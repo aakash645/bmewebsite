@@ -20,6 +20,7 @@ import Contact from "@/pages/Contact";
 import Events from "@/pages/Events";
 import Team from "@/pages/Team";
 import Conclave from "@/pages/Conclave";
+import Conclave2026 from "@/pages/Conclave2026";
 import Circulars from "@/pages/Circulars";
 import Gallery from "@/pages/Gallery";
 import Membership from "@/pages/Membership";
@@ -40,6 +41,7 @@ function Router() {
           <Route path="/events" component={Events} />
           <Route path="/team" component={Team} />
           <Route path="/conclave" component={Conclave} />
+          <Route path="/conclave2026" component={Conclave2026} />
           <Route path="/circulars" component={Circulars} />
           <Route path="/gallery" component={Gallery} />
           <Route path="/membership" component={Membership} />
