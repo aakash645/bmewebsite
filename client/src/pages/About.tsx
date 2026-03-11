@@ -5,6 +5,7 @@ import { useState, useEffect, useRef } from "react";
 import bme1 from "@assets/bme1_1773052578105.jpeg";
 import bme3 from "@assets/bme3_1773052578114.jpeg";
 import hemantPareikhImg from "@assets/Hemant_K_Parekh_1773057523566.png";
+import copperMetalImg from "@assets/Moffatt-Scrap-Iron-Metal-Campbellville-non-ferrous_1773218278459.jpg";
 
 // Import images
 import sushilKothariImg from "@assets/Sushil_Kothari_F_1773049201801.jpg";
@@ -49,7 +50,7 @@ export default function About() {
       <PageHero 
         title="About Us" 
         subtitle="Heritage, Leadership & Vision of Bombay Metal Exchange Ltd."
-        backgroundImage={bme1}
+        backgroundImage={copperMetalImg}
         category="Our Journey"
       />
 

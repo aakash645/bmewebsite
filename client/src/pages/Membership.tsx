@@ -3,6 +3,7 @@ import { CheckCircle2, Building2, UserPlus, FileCheck, Zap } from "lucide-react"
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import bme2 from "@assets/bme2_1773052578113.jpeg";
+import copperMetalImg from "@assets/Moffatt-Scrap-Iron-Metal-Campbellville-non-ferrous_1773218278459.jpg";
 
 export default function Membership() {
   return (
@@ -10,7 +11,7 @@ export default function Membership() {
       <PageHero 
         title="Become a Member" 
         subtitle="Join the most influential network of non-ferrous metal traders and industries in India."
-        backgroundImage={bme2}
+        backgroundImage={copperMetalImg}
         category="Join BME"
       />
 

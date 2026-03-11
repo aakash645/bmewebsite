@@ -2,6 +2,7 @@ import PageHero from "@/components/PageHero";
 import { Card, CardContent } from "@/components/ui/card";
 import { Briefcase, Mail, Linkedin } from "lucide-react";
 import bme4 from "@assets/bme4_1773052578114.jpeg";
+import copperMetalImg from "@assets/Moffatt-Scrap-Iron-Metal-Campbellville-non-ferrous_1773218278459.jpg";
 
 // Import images
 import sushilKothariImg from "@assets/Sushil_Kothari_F_1773049201801.jpg";
@@ -63,7 +64,7 @@ export default function Team() {
       <PageHero 
         title="Our Team" 
         subtitle="Meet the visionary leaders and dedicated professionals driving the BME legacy forward."
-        backgroundImage={bme4}
+        backgroundImage={copperMetalImg}
         category="Leadership"
       />
 

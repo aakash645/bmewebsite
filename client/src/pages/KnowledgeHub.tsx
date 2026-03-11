@@ -3,6 +3,7 @@ import { BookOpen, LineChart, HeartHandshake } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import bme9 from "@assets/bme9_1773052578117.jpeg";
 import bme11 from "@assets/bme11_1773052578118.jpeg";
+import copperMetalImg from "@assets/Moffatt-Scrap-Iron-Metal-Campbellville-non-ferrous_1773218278459.jpg";
 
 export default function KnowledgeHub() {
   return (
@@ -10,7 +11,7 @@ export default function KnowledgeHub() {
       <PageHero 
         title="Knowledge Hub" 
         subtitle="A storehouse of technical data and industry insights for our members."
-        backgroundImage={bme9}
+        backgroundImage={copperMetalImg}
         category="Resources"
       />
 

@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import bme4 from "@assets/bme4_1773052578114.jpeg";
 import bme6 from "@assets/bme6_1773052578115.jpeg";
 import bme7 from "@assets/bme7_1773052578116.jpeg";
+import copperMetalImg from "@assets/Moffatt-Scrap-Iron-Metal-Campbellville-non-ferrous_1773218278459.jpg";
 import bme8 from "@assets/bme8_1773052578116.jpeg";
 import bme1 from "@assets/bme1_1773052578105.jpeg";
 
@@ -15,7 +16,7 @@ export default function Conclave() {
       <PageHero 
         title="BME Conclave 2025" 
         subtitle="April 8-9, 2025 — The flagship annual gathering of the non-ferrous metals industry."
-        backgroundImage={bme1}
+        backgroundImage={copperMetalImg}
         category="Flagship Event"
       />
 

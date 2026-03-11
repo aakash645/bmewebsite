@@ -13,6 +13,7 @@ import bme6 from "@assets/bme6_1773052578115.jpeg";
 import bme7 from "@assets/bme7_1773052578116.jpeg";
 import bme8 from "@assets/bme8_1773052578116.jpeg";
 import bme13 from "@assets/bme13_1773052578119.jpeg";
+import copperMetalImg from "@assets/Moffatt-Scrap-Iron-Metal-Campbellville-non-ferrous_1773218278459.jpg";
 
 const events = [
   {
@@ -44,7 +45,7 @@ export default function Events() {
       <PageHero 
         title="Events & Exhibitions" 
         subtitle="Stay updated with our conclave, cyclothon, annual meetings, and networking events."
-        backgroundImage={bme3}
+        backgroundImage={copperMetalImg}
         category="Calendar"
       />
 

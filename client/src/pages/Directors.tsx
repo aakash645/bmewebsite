@@ -2,6 +2,7 @@ import PageHero from "@/components/PageHero";
 import { Card, CardContent } from "@/components/ui/card";
 import bme12 from "@assets/bme12_1773052578118.jpeg";
 import hemantPareikhImg from "@assets/Hemant_K_Parekh_1773057523566.png";
+import copperMetalImg from "@assets/Moffatt-Scrap-Iron-Metal-Campbellville-non-ferrous_1773218278459.jpg";
 
 // Import images
 import sushilKothariImg from "@assets/Sushil_Kothari_F_1773049201801.jpg";
@@ -46,7 +47,7 @@ export default function Directors() {
       <PageHero 
         title="Board of Directors" 
         subtitle="Visionary leaders guiding BME towards a sustainable future."
-        backgroundImage={bme12}
+        backgroundImage={copperMetalImg}
         category="Governance"
       />
 

@@ -2,6 +2,7 @@ import { Mail, Phone, MapPin, ExternalLink } from "lucide-react";
 import InquiryForm from "@/components/InquiryForm";
 import PageHero from "@/components/PageHero";
 import bme10 from "@assets/bme10_1773052578117.jpeg";
+import copperMetalImg from "@assets/Moffatt-Scrap-Iron-Metal-Campbellville-non-ferrous_1773218278459.jpg";
 
 export default function Contact() {
   return (
@@ -9,7 +10,7 @@ export default function Contact() {
       <PageHero 
         title="Contact Us" 
         subtitle="Get in touch with the apex body of non-ferrous metals. We are here to assist you."
-        backgroundImage={bme10}
+        backgroundImage={copperMetalImg}
         category="Get in Touch"
       />
 

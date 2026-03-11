@@ -2,6 +2,7 @@ import PageHero from "@/components/PageHero";
 import { Quote } from "lucide-react";
 import sushilKothariImg from "@assets/Sushil_Kothari_F_1773049068347.jpg";
 import bme6 from "@assets/bme6_1773052578115.jpeg";
+import copperMetalImg from "@assets/Moffatt-Scrap-Iron-Metal-Campbellville-non-ferrous_1773218278459.jpg";
 
 export default function President() {
   return (
@@ -9,7 +10,7 @@ export default function President() {
       <PageHero 
         title="President's Message" 
         subtitle="Preserving Our Legacy, Powering Our Future"
-        backgroundImage={bme6}
+        backgroundImage={copperMetalImg}
         category="Leadership"
       />
 

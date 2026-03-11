@@ -4,6 +4,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Card, CardContent } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import bme7 from "@assets/bme7_1773052578116.jpeg";
+import copperMetalImg from "@assets/Moffatt-Scrap-Iron-Metal-Campbellville-non-ferrous_1773218278459.jpg";
 
 export default function Products() {
   return (
@@ -11,7 +12,7 @@ export default function Products() {
       <PageHero 
         title="Products & Services" 
         subtitle="The backbone of electrical, construction, and manufacturing sectors."
-        backgroundImage={bme7}
+        backgroundImage={copperMetalImg}
         category="Portfolio"
       />
 

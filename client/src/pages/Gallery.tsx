@@ -1,5 +1,6 @@
 import PageHero from "@/components/PageHero";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import copperMetalImg from "@assets/Moffatt-Scrap-Iron-Metal-Campbellville-non-ferrous_1773218278459.jpg";
 
 // Import images
 import bme1 from "@assets/bme1_1773052578105.jpeg";
@@ -42,7 +43,7 @@ export default function Gallery() {
       <PageHero 
         title="BME Gallery" 
         subtitle="Visual highlights from our conclaves, award ceremonies, government interactions, and community activities."
-        backgroundImage={bme14}
+        backgroundImage={copperMetalImg}
         category="Visuals"
       />
 

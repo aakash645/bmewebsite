@@ -7,7 +7,7 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 import { useAnnouncements } from "@/hooks/use-announcements";
 import InquiryForm from "@/components/InquiryForm";
 import { format } from "date-fns";
-import bmeConclaveImg from "@assets/bme1_1773052578105.jpeg";
+import copperMetalImg from "@assets/Moffatt-Scrap-Iron-Metal-Campbellville-non-ferrous_1773218278459.jpg";
 
 export default function Home() {
   const { data: announcements, isLoading } = useAnnouncements();
@@ -18,8 +18,8 @@ export default function Home() {
       <section className="relative min-h-[80vh] sm:min-h-[90vh] flex items-center justify-center pt-16 sm:pt-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
-            src={bmeConclaveImg}
-            alt="Copper Metals Industrial"
+            src={copperMetalImg}
+            alt="Non-Ferrous Metals"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/70 to-transparent"></div>

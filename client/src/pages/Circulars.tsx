@@ -2,6 +2,7 @@ import { useState } from "react";
 import PageHero from "@/components/PageHero";
 import { FileText, Download, Calendar, TrendingUp } from "lucide-react";
 import bme8 from "@assets/bme8_1773052578116.jpeg";
+import copperMetalImg from "@assets/Moffatt-Scrap-Iron-Metal-Campbellville-non-ferrous_1773218278459.jpg";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { format } from "date-fns";
@@ -28,7 +29,7 @@ export default function Circulars() {
       <PageHero 
         title="Circulars & Notices" 
         subtitle="Stay updated with BME benchmark prices, government notifications, and important trade circulars."
-        backgroundImage={bme8}
+        backgroundImage={copperMetalImg}
         category="Announcements"
       />
 
