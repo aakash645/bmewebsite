@@ -14,8 +14,8 @@ export async function registerRoutes(
       const existing = await storage.getAnnouncements();
       if (existing.length === 0) {
         await storage.createAnnouncement({
-          title: "New BME App Launched",
-          content: "Stay updated on the go with our new BME app available for iOS and Android.",
+          title: "BME Mobile App - Launching Soon",
+          content: "We are excited to announce the upcoming launch of our new BME Mobile App. Stay tuned for the enhanced mobile experience with real-time market updates, easy access to benchmark pricing, and seamless industry connectivity - available on iOS and Android.",
         });
         await storage.createAnnouncement({
           title: "Benchmark Prices Updated",
