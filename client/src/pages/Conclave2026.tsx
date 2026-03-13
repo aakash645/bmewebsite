@@ -46,8 +46,8 @@ export default function Conclave2026() {
             {[
               {
                 icon: Sparkles,
-                title: "30+ Expo Stalls",
-                description: "Featuring latest technologies, innovations, and services for the metal industry"
+                title: "70+ Expo Stalls",
+                description: "Featuring latest technologies, innovations, and services for the non-ferrous metals industry"
               },
               {
                 icon: Users,
@@ -97,15 +97,25 @@ export default function Conclave2026() {
             </TabsList>
 
             <TabsContent value="day1" className="space-y-4">
+              <div className="space-y-2 mb-4">
+                <p className="text-sm font-semibold text-primary text-center">Strategy • Technology • Global Positioning • Circularity</p>
+              </div>
               <div className="space-y-6">
                 {[
-                  { time: "09:00 AM - 10:00 AM", event: "Registration & Welcome Breakfast", description: "Meet fellow industry members" },
-                  { time: "10:30 AM - 12:00 PM", event: "Inaugural Session", description: "Opening remarks from industry leaders and government officials" },
-                  { time: "12:15 PM - 01:15 PM", event: "Panel Discussion: Market Trends", description: "Copper, Zinc, and Aluminum market outlook for 2026" },
-                  { time: "01:15 PM - 02:30 PM", event: "Lunch Break", description: "Networking opportunity" },
-                  { time: "02:30 PM - 04:00 PM", event: "Expo Stalls & Interactions", description: "Visit and interact with industry partners" },
-                  { time: "04:00 PM - 05:30 PM", event: "Seminar: Policy & Regulations", description: "Key changes and opportunities in the sector" },
-                  { time: "06:00 PM onwards", event: "Welcome Dinner & Entertainment", description: "Networking dinner with cultural performances" }
+                  { time: "09:30 - 09:45", event: "Opening Remarks & BME Anthem", description: "Opening remarks by Amcee, BME Anthem & Corporate Video. Special opening cultural act by renowned artist" },
+                  { time: "09:45 - 10:00", event: "Welcome Address", speaker: "Manish Jain – Vice President, BME", description: "BME Story | Industry Evolution | Conclave Objectives" },
+                  { time: "10:00 - 11:30", event: "AI for Smart Manufacturing & Next-Gen Metals Business", speaker: "Keynote Speaker: Sanjeev Jain", description: "AI-driven efficiency | Predictive maintenance | Energy optimisation | Digital intelligence" },
+                  { time: "11:30 - 11:40", event: "Strategic Address", speaker: "Mahendra Mehta – Sr VP, BME", description: "Vision 2030 | National Integration | Industry Roadmap" },
+                  { time: "11:40 - 11:50", event: "Chairman's Address", description: "BME National Integration | Unified Industry voice | Policy initiatives | Roadmap to Vikasit Bharat 2047" },
+                  { time: "11:50 - 12:00", event: "President's Address", speaker: "Shri Sushil R. Kothari", description: "Cluster development | Unified National Platform | Launch of BME Vision 2030" },
+                  { time: "12:00 - 12:30", event: "Chief Guest & Guest of Honour Addresses", description: "Piyush Goyal | Anil Agarwal | G. Kishan Reddy | DPIIT Secretary | NITI Aayog Representative" },
+                  { time: "12:30 - 01:00", event: "Expo Inauguration", description: "Official opening of 70+ industry expo stalls" },
+                  { time: "01:00 - 02:00", event: "Lunch Break", description: "Networking opportunity" },
+                  { time: "02:00 - 03:30", event: "Global CEOs Leadership Forum", speaker: "Moderator: Mahendra Mehta", description: "India's Non-Ferrous Metals: The Next Global Growth Story. Speakers: Sachin Gupta (Trafigura India), Mr. Furukawa (Marubeni India), CEO Glencore, Sanjay Mishra (Al Qaryan), Mayur Karmakar (ICA). Topics: Global trade flows | China+1 | Investment outlook | ESG | Supply chain realignment" },
+                  { time: "03:30 - 04:15", event: "Copper & Aluminium – India's Expansion Blueprint", speaker: "Moderator: Abhineet Aggarwal", description: "Speakers: Sunita Roy (Kutch Copper), Rohit Pathak (Birla Copper), Puneet Khurana (Vedanta), CEO Jindal Aluminium. Focus: Capacity expansion | Value addition | Import substitution | Global competitiveness" },
+                  { time: "04:15 - 05:00", event: "Fireside Chat – Industry Leaders", speaker: "Moderator: Sandeep Jain", description: "From Cycles to Champions. Participants: Inder Jaisinghani, Tribhuvan Kabra, Rajat Agrawal, D K Jain (Chairman Aggarwal Metals), Chairman KEI, Rikab Mehta (MD Mehta Group). Topics: Scaling Indian brands globally | Managing volatility | Manufacturing leadership" },
+                  { time: "05:00 - 06:00", event: "Recycling the Future", speaker: "Moderator: Sandeep Vakharia", description: "Non-Ferrous Metals, E-Waste & India's Circular Commitment. Speakers: Rajat Aggarwal (Gravita), Mohan Aggarwal (Century), Kamlesh Jain (Jain Metal Recycling), Devendra Surana (Bhagyanagar India), Sanjay Mehta (MRAI), Anup Agnihotri (JNARDC), MEA Secretary, Mujtaba (BMR), Metco Dhaval, CPCB Chairman. Focus: Formalisation | EPR reforms | Organised recycling | Traceability | Circular economy" },
+                  { time: "08:30 PM", event: "Awards Night & Gala Dinner", description: "Felicitations of Sponsors & Co-hosts at Hotel Shangri-La. Cocktail reception and gala dinner with entertainment" }
                 ].map((item, i) => (
                   <div key={i} className="flex gap-4 p-4 rounded-lg bg-white border border-border hover:shadow-md transition-all">
                     <div className="flex flex-col items-center">
@@ -115,7 +125,8 @@ export default function Conclave2026() {
                     <div className="flex-1 pb-4">
                       <p className="text-sm font-semibold text-primary">{item.time}</p>
                       <h4 className="text-lg font-bold mt-1">{item.event}</h4>
-                      <p className="text-sm text-muted-foreground mt-1">{item.description}</p>
+                      {item.speaker && <p className="text-xs font-semibold text-primary mt-1">{item.speaker}</p>}
+                      <p className="text-sm text-muted-foreground mt-2">{item.description}</p>
                     </div>
                   </div>
                 ))}
@@ -123,15 +134,21 @@ export default function Conclave2026() {
             </TabsContent>
 
             <TabsContent value="day2" className="space-y-4">
+              <div className="space-y-2 mb-4">
+                <p className="text-sm font-semibold text-primary text-center">Downstream Growth • Finance • Integration • Policy</p>
+              </div>
               <div className="space-y-6">
                 {[
-                  { time: "09:00 AM - 09:30 AM", event: "Day 2 Welcome & Coffee", description: "Start your morning with networking" },
-                  { time: "09:30 AM - 11:00 AM", event: "Panel Discussion: Global Trade", description: "International markets, tariffs, and trade agreements" },
-                  { time: "11:15 AM - 12:30 PM", event: "Seminar: Sustainability & Recycling", description: "Green initiatives and circular economy practices" },
-                  { time: "12:30 PM - 01:30 PM", event: "Lunch Break", description: "Networking and relaxation" },
-                  { time: "01:30 PM - 03:00 PM", event: "Industry Roundtable Discussions", description: "Interactive sessions on key challenges and solutions" },
-                  { time: "03:15 PM - 04:15 PM", event: "Expo Stalls & Networking", description: "Final opportunities to connect with exhibitors" },
-                  { time: "04:30 PM - 05:00 PM", event: "Closing Ceremony", description: "Key takeaways and announcement of next year's venue" }
+                  { time: "09:30 - 09:40", event: "Opening Remarks", speaker: "Jayesh Shah – Gujarat Zone President", description: "Regional perspectives on industry growth" },
+                  { time: "09:40 - 09:50", event: "Opening Remarks", speaker: "South Zone President & East Zone President", description: "Cluster Development | National Integration" },
+                  { time: "10:00 - 11:00", event: "Motivational Leadership Session", description: "Inspirational insights from industry veterans" },
+                  { time: "11:15 - 12:15", event: "India's Downstream Growth – Manufacturing to Global Brands", speaker: "Moderator: Rajesh Aggarwal (Leebo Group)", description: "Speakers: D K Jain (Aggarwal Metals), Raghav Mittal (CEO Mettubes), Gopal Kabra, Apar Group Representative, Vishnu Aggarwal (NewIndia Group), Milan Mehta (Precision Wires). Focus: Value addition | Branding | OEM integration | Export readiness | Technology upgradation" },
+                  { time: "12:15 - 01:15", event: "Hedging, Trade & Finance – The New Age Metals Business", description: "Speakers: Chitranjan Rege (Big Mint), Mrityunjay Jha (Zee Business), Bank Representative, NBFC/TReDS, Aurobindo Gyan. Focus: Commodity hedging | Structured trade finance | Digital metal book | MSME liquidity" },
+                  { time: "01:15 - 02:00", event: "Lunch Break", description: "Networking and relaxation" },
+                  { time: "02:00 - 03:00", event: "State Industrial Partnerships & MoU Signing", speaker: "Devendra Fadnavis (Invited), P. Velrasu (MIDC CEO), GIDC & RIICO Representatives, Invest India team", description: "Maharashtra Metal Hub | Cluster model | Policy support" },
+                  { time: "03:00 - 04:00", event: "National Integration Roundtable & MoU Signing", description: "Participants: ALEMAI, BNF, BMR, LEAD Association, Ferro Alloys Association, Delhi Metals, ANMA, MRAI. Outcome: Formation of BME National Council" },
+                  { time: "04:00 - 04:30", event: "DPIIT Policy Interaction", description: "Manufacturing incentives | Ease of doing business | Industry roadmap" },
+                  { time: "04:30 - 05:30", event: "High Tea & Networking", description: "Parallel Breakout sessions: Lead Metals | Ferro Alloys | BIS | Base Metals (Zinc, Tin, Cobalt)" }
                 ].map((item, i) => (
                   <div key={i} className="flex gap-4 p-4 rounded-lg bg-white border border-border hover:shadow-md transition-all">
                     <div className="flex flex-col items-center">
@@ -141,7 +158,8 @@ export default function Conclave2026() {
                     <div className="flex-1 pb-4">
                       <p className="text-sm font-semibold text-primary">{item.time}</p>
                       <h4 className="text-lg font-bold mt-1">{item.event}</h4>
-                      <p className="text-sm text-muted-foreground mt-1">{item.description}</p>
+                      {item.speaker && <p className="text-xs font-semibold text-primary mt-1">{item.speaker}</p>}
+                      <p className="text-sm text-muted-foreground mt-2">{item.description}</p>
                     </div>
                   </div>
                 ))}
