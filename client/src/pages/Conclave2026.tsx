@@ -18,7 +18,7 @@ export default function Conclave2026() {
       {/* HERO CTA SECTION */}
       <section className="py-6 md:py-8 bg-primary text-white text-center">
         <div className="container mx-auto px-4 md:px-6">
-          <p className="text-sm md:text-base font-semibold mb-4">Secure your registration for India's premier metals industry event</p>
+          <p className="text-sm md:text-base font-semibold mb-4">Secure your registration for India's premier non-ferrous metals industry event</p>
           <a href="https://conclave.bme.in/" target="_blank" rel="noopener noreferrer">
             <Button size="lg" className="bg-white text-primary hover:bg-white/90 rounded-full px-10 font-semibold">
               Register Now

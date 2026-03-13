@@ -29,7 +29,7 @@ export default function Membership() {
                   "Powerful Representation in FICCI, ASSOCHAM, and IMC",
                   "Arbitration & Mediation services for trade disputes",
                   "Invitations to National & International Trade Fairs",
-                  "Real-time market updates via BME Mobile App",
+                  "Real-time market updates via BME App (Launching Soon)",
                   "Networking with 800+ industry leaders across India",
                 ].map((benefit, i) => (
                   <li key={i} className="flex items-center gap-3">

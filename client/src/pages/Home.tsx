@@ -208,8 +208,8 @@ export default function Home() {
               
               <div className="space-y-6">
                 <div className="bg-primary/5 p-6 rounded-2xl shadow-sm border border-primary/20">
-                  <h4 className="font-bold font-serif text-xl mb-2">BME App</h4>
-                  <p className="text-muted-foreground text-sm">Stay updated on the go. Available for iOS and Android.</p>
+                  <h4 className="font-bold font-serif text-xl mb-2">BME New App Launching Soon</h4>
+                  <p className="text-muted-foreground text-sm">Stay tuned for the enhanced mobile experience on iOS and Android.</p>
                 </div>
                 <div className="bg-primary/5 p-6 rounded-2xl shadow-sm border border-primary/20">
                   <h4 className="font-bold font-serif text-xl mb-2">Real-time Updates</h4>
