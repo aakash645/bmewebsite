@@ -14,16 +14,16 @@ export async function registerRoutes(
       const existing = await storage.getAnnouncements();
       if (existing.length === 0) {
         await storage.createAnnouncement({
-          title: "BME Mobile App - Launching Soon",
+          title: "BME Conclave 2026",
+          content: "Join us for the flagship national gathering of India's non-ferrous metals industry on April 8-9, 2026 at Bharat Mandapam, New Delhi. Connect with 800+ industry leaders, explore 70+ expo stalls, and participate in strategic discussions on market trends and policy reforms.",
+        });
+        await storage.createAnnouncement({
+          title: "BME App Launching Soon",
           content: "We are excited to announce the upcoming launch of our new BME Mobile App. Stay tuned for the enhanced mobile experience with real-time market updates, easy access to benchmark pricing, and seamless industry connectivity - available on iOS and Android.",
         });
         await storage.createAnnouncement({
           title: "Benchmark Prices Updated",
           content: "Latest benchmark prices for Copper and Zinc have been released and circulated to members.",
-        });
-        await storage.createAnnouncement({
-          title: "Annual General Meeting 2026",
-          content: "The upcoming AGM will be held next month to discuss the future digital transformation of the Exchange.",
         });
       }
     } catch (error) {
