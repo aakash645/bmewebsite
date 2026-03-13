@@ -8,6 +8,7 @@ import NotFound from "@/pages/not-found";
 // Components
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import AppLaunchBanner from "@/components/AppLaunchBanner";
 
 // Pages
 import Home from "@/pages/Home";
@@ -27,8 +28,10 @@ import Membership from "@/pages/Membership";
 
 function Router() {
   return (
-    <div className="min-h-screen flex flex-col pt-20">
-      <Navbar />
+    <div className="min-h-screen flex flex-col">
+      <AppLaunchBanner />
+      <div className="pt-20">
+        <Navbar />
       <main className="flex-grow flex flex-col">
         <Switch>
           <Route path="/" component={Home} />
@@ -49,6 +52,7 @@ function Router() {
         </Switch>
       </main>
       <Footer />
+      </div>
     </div>
   );
 }

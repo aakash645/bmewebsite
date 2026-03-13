@@ -15,6 +15,18 @@ export default function Conclave2026() {
         category="Flagship Event"
       />
 
+      {/* HERO CTA SECTION */}
+      <section className="py-6 md:py-8 bg-primary text-white text-center">
+        <div className="container mx-auto px-4 md:px-6">
+          <p className="text-sm md:text-base font-semibold mb-4">Secure your registration for India's premier metals industry event</p>
+          <a href="https://conclave.bme.in/" target="_blank" rel="noopener noreferrer">
+            <Button size="lg" className="bg-white text-primary hover:bg-white/90 rounded-full px-10 font-semibold">
+              Register Now
+            </Button>
+          </a>
+        </div>
+      </section>
+
       {/* ABOUT SECTION */}
       <section className="py-12 md:py-24 bg-background">
         <div className="container mx-auto px-4 md:px-6">
@@ -219,9 +231,11 @@ export default function Conclave2026() {
           <p className="text-lg text-white/80 mb-8 max-w-2xl mx-auto">
             Secure your spot at India's premier non-ferrous metals industry gathering. Register now to access exclusive networking opportunities and industry insights.
           </p>
-          <Button size="lg" className="bg-white text-primary hover:bg-white/90 rounded-full px-10 font-semibold">
-            Register Now
-          </Button>
+          <a href="https://conclave.bme.in/" target="_blank" rel="noopener noreferrer">
+            <Button size="lg" className="bg-white text-primary hover:bg-white/90 rounded-full px-10 font-semibold">
+              Register Now
+            </Button>
+          </a>
         </div>
       </section>
     </div>
