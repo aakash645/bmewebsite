@@ -28,10 +28,10 @@ export default function Footer() {
           <div>
             <h3 className="font-serif text-lg font-semibold mb-4 text-primary">Resources</h3>
             <ul className="space-y-2 text-sm text-white/80">
-              <li><Link href="/knowledge" className="hover:text-primary transition-colors">Knowledge Hub</Link></li>
-              <li><Link href="/events" className="hover:text-primary transition-colors">Events</Link></li>
-              <li><Link href="/gallery" className="hover:text-primary transition-colors">Gallery</Link></li>
-              <li><Link href="/membership" className="hover:text-primary transition-colors">Membership</Link></li>
+              <li><Link href="/privacy-policy" className="hover:text-primary transition-colors">Privacy Policy</Link></li>
+              <li><Link href="/terms-and-conditions" className="hover:text-primary transition-colors">Terms & Conditions</Link></li>
+              <li><Link href="/refund-policy" className="hover:text-primary transition-colors">Refund Policy</Link></li>
+              <li><Link href="/cancellation-policy" className="hover:text-primary transition-colors">Cancellation Policy</Link></li>
             </ul>
           </div>
 
@@ -54,12 +54,8 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-white/50">
+        <div className="border-t border-white/10 pt-8 flex flex-col items-center justify-center text-xs text-white/50">
           <p>&copy; {new Date().getFullYear()} Bombay Metal Exchange Ltd. All rights reserved.</p>
-          <div className="flex gap-6 mt-4 md:mt-0">
-            <Link href="#" className="hover:text-primary transition-colors">Privacy Policy</Link>
-            <Link href="#" className="hover:text-primary transition-colors">Terms of Service</Link>
-          </div>
         </div>
       </div>
     </footer>

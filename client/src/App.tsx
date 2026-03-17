@@ -25,6 +25,10 @@ import Conclave2026 from "@/pages/Conclave2026";
 import Circulars from "@/pages/Circulars";
 import Gallery from "@/pages/Gallery";
 import Membership from "@/pages/Membership";
+import PrivacyPolicy from "@/pages/PrivacyPolicy";
+import TermsAndConditions from "@/pages/TermsAndConditions";
+import RefundPolicy from "@/pages/RefundPolicy";
+import CancellationPolicy from "@/pages/CancellationPolicy";
 
 function Router() {
   return (
@@ -48,6 +52,10 @@ function Router() {
           <Route path="/circulars" component={Circulars} />
           <Route path="/gallery" component={Gallery} />
           <Route path="/membership" component={Membership} />
+          <Route path="/privacy-policy" component={PrivacyPolicy} />
+          <Route path="/terms-and-conditions" component={TermsAndConditions} />
+          <Route path="/refund-policy" component={RefundPolicy} />
+          <Route path="/cancellation-policy" component={CancellationPolicy} />
           <Route component={NotFound} />
         </Switch>
       </main>
